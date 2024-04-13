@@ -1,0 +1,147 @@
+export const temp1Logic = () => {
+  document.querySelectorAll(".extra-text").forEach((eachtext) => {
+    eachtext.classList.add("opacity-0");
+  });
+
+  let footerInput = document.querySelector(".footer-text");
+  let footerContent = document.querySelector(".footer-content");
+  let mainContentInputs = document.querySelectorAll(".input-wrapper input");
+  let mainContentInputsFile = document.querySelectorAll(
+    ".input-wrapper input[type=file]"
+  );
+
+  const enterFooterContent = (e) => {
+    let value = e.target.value;
+    footerContent.textContent = value;
+  };
+
+  const editmainContent = (e) => {
+    let RelatedContent = e.target.closest(".input-wrapper");
+
+    if (RelatedContent.classList[0] === "first") {
+      let getTypeName = e.target.getAttribute("get-type-name");
+
+      if (getTypeName === "name") {
+        document.querySelector(".first-display h1").textContent =
+          e.target.value;
+      } else if (getTypeName === "desc") {
+        document.querySelector(".first-display p").textContent = e.target.value;
+      } else if (getTypeName === "price") {
+        document.querySelector(".first-display span").textContent =
+          e.target.value;
+      } else if (getTypeName === "extra") {
+        if (e.target.value.length > 0) {
+          document
+            .querySelector(".first-display .extra-text")
+            .classList.remove("opacity-0");
+        } else {
+          document
+            .querySelector(".first-display .extra-text")
+            .classList.add("opacity-0");
+        }
+        document.querySelector(".first-display .extra-text p").textContent =
+          e.target.value;
+      } else if (getTypeName === "font") {
+        let previousElement = e.target.previousElementSibling;
+        let getTypeNameLocal = previousElement.getAttribute("get-type-name");
+
+        if (getTypeNameLocal === "name") {
+          document.querySelector(
+            ".first-display h1"
+          ).style.fontSize = `${e.target.value}px`;
+        } else if (getTypeNameLocal === "desc") {
+          document.querySelector(
+            ".first-display p"
+          ).style.fontSize = `${e.target.value}px`;
+        }
+      }
+    }
+
+    if (RelatedContent.classList[0] === "second") {
+      let getTypeName = e.target.getAttribute("get-type-name");
+
+      if (getTypeName === "name") {
+        document.querySelector(".second-display h1").textContent =
+          e.target.value;
+      } else if (getTypeName === "desc") {
+        document.querySelector(".second-display p").textContent =
+          e.target.value;
+      } else if (getTypeName === "price") {
+        document.querySelector(".second-display span").textContent =
+          e.target.value;
+      } else if (getTypeName === "extra") {
+        document.querySelector(".second-display .extra-text").textContent =
+          e.target.value;
+
+        if (e.target.value.length > 0) {
+          document
+            .querySelector(".second-display .extra-text")
+            .classList.remove("opacity-0");
+        } else {
+          document
+            .querySelector(".second-display .extra-text")
+            .classList.add("opacity-0");
+        }
+      } else if (getTypeName === "font") {
+        let previousElement = e.target.previousElementSibling;
+        let getTypeNameLocal = previousElement.getAttribute("get-type-name");
+
+        if (getTypeNameLocal === "name") {
+          document.querySelector(
+            ".second-display h1"
+          ).style.fontSize = `${e.target.value}px`;
+        } else if (getTypeNameLocal === "desc") {
+          document.querySelector(
+            ".second-display p"
+          ).style.fontSize = `${e.target.value}px`;
+        }
+      }
+    }
+  };
+
+  const ReadableFormImg = (file, element) => {
+    var reader = new FileReader();
+    reader.onload = function () {
+      element.src = reader.result;
+    };
+    if (file) {
+      reader.readAsDataURL(file);
+    }
+  };
+
+  const editMainImg = (e) => {
+    let files = e.target.files[0];
+
+    let RelatedContent = e.target.closest(".input-wrapper");
+    console.log(RelatedContent.classList[0]);
+    if (RelatedContent.classList[0] === "first") {
+      ReadableFormImg(files, document.querySelector(".first-display img"));
+    }
+
+    if (RelatedContent.classList[0] === "second") {
+      ReadableFormImg(files, document.querySelector(".second-display img"));
+    }
+
+    if (RelatedContent.classList[0] === "third") {
+      ReadableFormImg(files, document.querySelector(".third-display img"));
+    }
+
+    if (RelatedContent.classList[0] === "fourth") {
+      ReadableFormImg(files, document.querySelector(".fourth-display img"));
+    }
+
+    if (RelatedContent.classList[0] === "fifth") {
+      ReadableFormImg(files, document.querySelector(".fifth-display img"));
+    }
+  };
+
+  mainContentInputs.forEach((EachInput) => {
+    EachInput.addEventListener("keyup", editmainContent);
+  });
+
+  mainContentInputsFile.forEach((EachInput) => {
+    EachInput.addEventListener("change", editMainImg);
+  });
+
+  footerInput.addEventListener("keyup", enterFooterContent);
+};

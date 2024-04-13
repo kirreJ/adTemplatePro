@@ -1,17 +1,38 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+import * as React from "react";
+import * as ReactDOM from "react-dom/client";
+import { createBrowserRouter, RouterProvider } from "react-router-dom";
+import "./index.css";
+import { Temp1 } from "./pages/Temp1";
+import { Temp2 } from "./pages/Temp2";
+import { Temp3 } from "./pages/Temp3";
+import { Temp4 } from "./pages/Temp4";
+import { Temp5 } from "./pages/Temp5";
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
-root.render(
+const router = createBrowserRouter([
+  {
+    path: "/",
+    element: <Temp1 />,
+  },
+  {
+    path: "/template2",
+    element: <Temp2 />,
+  },
+  {
+    path: "/template3",
+    element: <Temp3 />,
+  },
+  {
+    path: "/template4",
+    element: <Temp4 />,
+  },
+  {
+    path: "/template5",
+    element: <Temp5 />,
+  },
+]);
+
+ReactDOM.createRoot(document.getElementById("root")).render(
   <React.StrictMode>
-    <App />
+    <RouterProvider router={router} />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();
