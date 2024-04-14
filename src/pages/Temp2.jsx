@@ -112,8 +112,8 @@ export const Temp2 = () => {
   ];
 
   return (
-    <div className="grid overflow-hidden grid-cols-2 print_me_grid">
-      <div className="h-[100vh] py-20 overflow-auto no-scrollbar left-area-temp1">
+    <div className="grid overflow-hidden grid-cols-[1fr_793.7007874px] print_me_grid">
+      <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
             <div className="flex items-center gap-2 mb-5">
@@ -1562,19 +1562,20 @@ export const Temp2 = () => {
           </form>
         </div>
       </div>
-      <div className="bg-[#F3F3F3] bg-cover-area-print h-[100vh] overflow-auto py-10 no-scrollbar">
+
+      <div className="bg-[#F3F3F3] bg-cover-area-print h-[100vh] overflow-auto  no-scrollbar">
         <div
-          className="bg-[#fff] mx-auto w-[594px] h-[841px] box-shadow-ad flex flex-col"
+          className="bg-[#fff] mx-auto w-[793.7007874px] h-[1122.519685px] box-shadow-ad flex flex-col"
           style={{ backgroundColor: AdPageColor }}
         >
           <img src={header} alt="" />
           <div className="ad-img-area ad-img-area-temp-2 grid grid-cols-2 gap-2 flex-1">
             <div className="flex flex-col gap-1">
-              <div className="h-[250px] first-display relative">
+              <div className="h-[338px] first-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[250px] object-cover"
+                  className="w-full h-[338px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
@@ -1627,11 +1628,11 @@ export const Temp2 = () => {
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[250px] second-display relative">
+              <div className="h-[330px] second-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[250px] object-cover"
+                  className="w-full h-[330px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
@@ -1684,11 +1685,11 @@ export const Temp2 = () => {
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[156px] third-display relative">
+              <div className="h-[220px] third-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[156px] object-cover"
+                  className="w-full h-[220px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
@@ -1743,11 +1744,11 @@ export const Temp2 = () => {
               </div>
             </div>
             <div className="flex fourth-display flex-col gap-1">
-              <div className="h-[330px] relative">
+              <div className="h-[448px] relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[330px] object-cover"
+                  className="w-full h-[448px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
@@ -1800,11 +1801,11 @@ export const Temp2 = () => {
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[330px] fifth-display relative">
+              <div className="h-[445px] fifth-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[330px] object-cover"
+                  className="w-full h-[445px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>

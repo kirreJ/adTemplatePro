@@ -215,18 +215,18 @@ textarea {
     padding: 0px !important;
     background: transparent !important;
   }
-  .flex-col-area-print > * {
+  /* .flex-col-area-print > * {
     flex: 1;
   }
   .flex-col-area-print > * img {
     height: 450px;
-  }
-  .bg-cover-area-print > *:first-child {
+  } */
+  /* .bg-cover-area-print > *:first-child {
     width: 100% !important;
     height: 100% !important;
-  }
+  } */
 
-  .ad-img-area-temp-2 > *:first-child > *:first-child,
+  /* .ad-img-area-temp-2 > *:first-child > *:first-child,
   .ad-img-area-temp-2 > *:first-child > *:nth-child(2) {
     height: 350px;
   }
@@ -247,7 +247,7 @@ textarea {
   .ad-img-area-temp-2 > *:first-child > *:nth-child(2) img,
   .ad-img-area-temp-2 > *:first-child > *:nth-child(3) img {
     height: 100%;
-  }
+  } */
   body .print_me_grid {
     grid-template-columns: 1fr;
   }

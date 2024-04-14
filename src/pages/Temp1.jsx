@@ -57,7 +57,7 @@ export const Temp1 = () => {
   ];
 
   return (
-    <div className="grid overflow-hidden grid-cols-2 print_me_grid">
+    <div className="grid overflow-hidden grid-cols-[1fr_793.7007874px] print_me_grid">
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
@@ -708,20 +708,20 @@ export const Temp1 = () => {
           </form>
         </div>
       </div>
-      <div className="bg-[#F3F3F3] bg-cover-area-print  h-[100vh] overflow-auto py-10 no-scrollbar">
+      <div className="bg-[#F3F3F3] bg-cover-area-print  h-[100vh] overflow-auto  no-scrollbar">
         <div
           ref={targetRef}
           style={{ backgroundColor: AdPageColor }}
-          className="mx-auto w-[594px]  h-[841px] box-shadow-ad flex flex-col"
+          className="mx-auto w-[793.7007874px] h-[1122.519685px] box-shadow-ad flex flex-col"
         >
           <img src={header} alt="" />
           <div className="ad-img-area grid grid-cols-1 gap-2 flex-1">
             <div className="flex flex-col flex-col-area-print  gap-1">
-              <div className="h-[332px] first-display relative">
+              <div className="h-[450px] first-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[332px] object-cover"
+                  className="w-full h-[450px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
@@ -775,11 +775,11 @@ export const Temp1 = () => {
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[332px] second-display relative">
+              <div className="h-[450px] second-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[332px] object-cover"
+                  className="w-full h-[450px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
