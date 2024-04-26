@@ -1,6 +1,6 @@
 export const temp1Logic = () => {
   document.querySelectorAll(".extra-text").forEach((eachtext) => {
-    eachtext.classList.add("opacity-0");
+    eachtext.classList.add("hidden");
   });
 
   let footerInput = document.querySelector(".footer-text");
@@ -33,11 +33,11 @@ export const temp1Logic = () => {
         if (e.target.value.length > 0) {
           document
             .querySelector(".first-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         } else {
           document
             .querySelector(".first-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         }
         document.querySelector(".first-display .extra-text p").textContent =
           e.target.value;
@@ -76,11 +76,11 @@ export const temp1Logic = () => {
         if (e.target.value.length > 0) {
           document
             .querySelector(".second-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         } else {
           document
             .querySelector(".second-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -103,6 +103,7 @@ export const temp1Logic = () => {
     var reader = new FileReader();
     reader.onload = function () {
       element.src = reader.result;
+      element.classList.add("product-image-added");
     };
     if (file) {
       reader.readAsDataURL(file);

@@ -1,6 +1,6 @@
 export const temp2Logic = () => {
   document.querySelectorAll(".extra-text").forEach((eachtext) => {
-    eachtext.classList.add("opacity-0");
+    eachtext.classList.add("hidden");
   });
 
   let footerInput = document.querySelector(".footer-text");
@@ -36,11 +36,11 @@ export const temp2Logic = () => {
         if (e.target.value.length === 0) {
           document
             .querySelector(".first-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         } else {
           document
             .querySelector(".first-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -77,11 +77,11 @@ export const temp2Logic = () => {
         if (e.target.value.length === 0) {
           document
             .querySelector(".second-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         } else {
           document
             .querySelector(".second-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -117,11 +117,11 @@ export const temp2Logic = () => {
         if (e.target.value.length === 0) {
           document
             .querySelector(".third-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         } else {
           document
             .querySelector(".third-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -158,11 +158,11 @@ export const temp2Logic = () => {
         if (e.target.value.length === 0) {
           document
             .querySelector(".fourth-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         } else {
           document
             .querySelector(".fourth-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -198,11 +198,11 @@ export const temp2Logic = () => {
         if (e.target.value.length === 0) {
           document
             .querySelector(".fifth-display .extra-text")
-            .classList.add("opacity-0");
+            .classList.add("hidden");
         } else {
           document
             .querySelector(".fifth-display .extra-text")
-            .classList.remove("opacity-0");
+            .classList.remove("hidden");
         }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
@@ -225,6 +225,8 @@ export const temp2Logic = () => {
     var reader = new FileReader();
     reader.onload = function () {
       element.src = reader.result;
+
+      element.classList.add("product-image-added");
     };
     if (file) {
       reader.readAsDataURL(file);
@@ -235,7 +237,7 @@ export const temp2Logic = () => {
     let files = e.target.files[0];
 
     let RelatedContent = e.target.closest(".input-wrapper");
-    console.log(RelatedContent.classList[0]);
+
     if (RelatedContent.classList[0] === "first") {
       ReadableFormImg(files, document.querySelector(".first-display img"));
     }
