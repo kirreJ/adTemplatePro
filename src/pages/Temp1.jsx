@@ -4,8 +4,10 @@ import product from "../assets/img/product.png";
 import { temp1Logic } from "../assets/js/temp1";
 import Draggable from "react-draggable";
 import { Link } from "react-router-dom";
-import { usePDF } from "react-to-pdf";
+import { useRef } from "react";
+
 export const Temp1 = () => {
+  const targetRef = useRef();
   const [priceBGone, setpriceBGone] = useState("#D83339");
   const [extraBGone, setextraBGone] = useState("#dde459");
   const [priceBGtwo, setpriceBGtwo] = useState("#D83339");
@@ -39,8 +41,6 @@ export const Temp1 = () => {
   const [clippathpricetwo, setclippathpricetwo] = useState(
     "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
   );
-
-  const { toPDF, targetRef } = usePDF({ filename: "page.pdf" });
 
   useEffect(() => {
     temp1Logic();
@@ -699,7 +699,6 @@ export const Temp1 = () => {
               className="flex items-center justify-center text-[#000] h-[45px] bg-[#F1A462] rounded-full w-[140px] font-bold mt-4"
               onClick={(e) => {
                 e.preventDefault();
-
                 window.print();
               }}
             >
@@ -711,6 +710,7 @@ export const Temp1 = () => {
       <div className="bg-[#F3F3F3] bg-cover-area-print  h-[100vh] overflow-auto  no-scrollbar">
         <div
           ref={targetRef}
+          id="content-id"
           style={{ backgroundColor: AdPageColor }}
           className="mx-auto w-[793.7007874px] h-[1122.519685px] box-shadow-ad flex flex-col"
         >
@@ -740,7 +740,7 @@ export const Temp1 = () => {
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpriceone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -761,7 +761,7 @@ export const Temp1 = () => {
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3 text-shadow text-[#fff] font-bold text-[25px] rounded-lg  extra-text    ${
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text    ${
                       clippathextraone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6 "
@@ -798,7 +798,7 @@ export const Temp1 = () => {
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
                     }}
-                    className="absolute    top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg"
+                    className="absolute    top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg"
                   >
                     240$
                   </span>
@@ -812,7 +812,7 @@ export const Temp1 = () => {
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className="absolute  top-5 left-0 px-3 py-3 text-shadow text-[#fff] font-bold text-[25px] rounded-lg  extra-text "
+                    className="absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text "
                   >
                     <p>Extra Text</p>
                   </div>
