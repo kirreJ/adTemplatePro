@@ -116,7 +116,7 @@ export const Temp2 = () => {
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
-            <div className="flex items-center gap-2 mb-5">
+            <div className="grid grid-cols-3 gap-2 mb-5">
               <Link
                 to="/"
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
@@ -129,7 +129,7 @@ export const Temp2 = () => {
               >
                 Template Two
               </Link>
-              {/* <Link
+              <Link
                 to="/template3"
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
@@ -146,7 +146,7 @@ export const Temp2 = () => {
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2 flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
                 Template Five
-              </Link> */}
+              </Link>
             </div>
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
             <p className="text-[20px] mb-10">
@@ -1593,7 +1593,7 @@ export const Temp2 = () => {
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathpriceone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1614,7 +1614,7 @@ export const Temp2 = () => {
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1 text-shadow text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
                       clippathextraone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1650,7 +1650,7 @@ export const Temp2 = () => {
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathpricetwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1671,7 +1671,7 @@ export const Temp2 = () => {
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1 text-shadow text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
                       clippathextratwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1707,7 +1707,7 @@ export const Temp2 = () => {
                       fontSize:
                         pricesizethird == "" ? "30px" : `${pricesizethird}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathpricethird ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1728,7 +1728,7 @@ export const Temp2 = () => {
                       fontSize:
                         extrasizethird == "" ? "30px" : `${extrasizethird}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1 text-shadow text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
                       clippathextrathird ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1766,7 +1766,7 @@ export const Temp2 = () => {
                       fontSize:
                         pricesizefourth == "" ? "30px" : `${pricesizefourth}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathpricefourth ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1787,7 +1787,7 @@ export const Temp2 = () => {
                       fontSize:
                         extrasizefourth == "" ? "30px" : `${extrasizefourth}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1 text-shadow text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
                       clippathextrafourth ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1823,7 +1823,7 @@ export const Temp2 = () => {
                       fontSize:
                         pricesizefive == "" ? "30px" : `${pricesizefive}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none text-shadow text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathpricefive ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1844,7 +1844,7 @@ export const Temp2 = () => {
                       fontSize:
                         extrasizefive == "" ? "30px" : `${extrasizefive}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1 text-shadow text-[#fff] font-bold text-[25px]  rounded-lg  extra-text   ${
+                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px]  rounded-lg  extra-text   ${
                       clippathextrafive ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"

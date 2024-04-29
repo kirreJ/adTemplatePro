@@ -219,6 +219,45 @@ export const temp2Logic = () => {
         }
       }
     }
+
+    if (RelatedContent.classList[0] === "sixth") {
+      let getTypeName = e.target.getAttribute("get-type-name");
+
+      if (getTypeName === "name") {
+        document.querySelector(".six-display h1").textContent = e.target.value;
+      } else if (getTypeName === "desc") {
+        document.querySelector(".six-display p").textContent = e.target.value;
+      } else if (getTypeName === "price") {
+        document.querySelector(".six-display span").textContent =
+          e.target.value;
+      } else if (getTypeName === "extra") {
+        document.querySelector(".six-display .extra-text").textContent =
+          e.target.value;
+
+        if (e.target.value.length === 0) {
+          document
+            .querySelector(".six-display .extra-text")
+            .classList.add("hidden");
+        } else {
+          document
+            .querySelector(".six-display .extra-text")
+            .classList.remove("hidden");
+        }
+      } else if (getTypeName === "font") {
+        let previousElement = e.target.previousElementSibling;
+        let getTypeNameLocal = previousElement.getAttribute("get-type-name");
+
+        if (getTypeNameLocal === "name") {
+          document.querySelector(
+            ".six-display h1"
+          ).style.fontSize = `${e.target.value}px`;
+        } else if (getTypeNameLocal === "desc") {
+          document.querySelector(
+            ".six-display p"
+          ).style.fontSize = `${e.target.value}px`;
+        }
+      }
+    }
   };
 
   const ReadableFormImg = (file, element) => {
@@ -256,6 +295,10 @@ export const temp2Logic = () => {
 
     if (RelatedContent.classList[0] === "fifth") {
       ReadableFormImg(files, document.querySelector(".fifth-display img"));
+    }
+    console.log(RelatedContent);
+    if (RelatedContent.classList[0] === "sixth") {
+      ReadableFormImg(files, document.querySelector(".six-display img"));
     }
   };
 

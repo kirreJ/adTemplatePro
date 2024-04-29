@@ -61,7 +61,7 @@ export const Temp1 = () => {
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
-            <div className="flex items-center gap-2 mb-5">
+            <div className="grid grid-cols-3 gap-2 mb-5">
               <Link
                 to="/"
                 className="bg-[#F1A462] p-2 flex-1 font-bold rounded text-center"
@@ -74,7 +74,7 @@ export const Temp1 = () => {
               >
                 Template Two
               </Link>
-              {/* <Link
+              <Link
                 to="/template3"
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
@@ -91,7 +91,7 @@ export const Temp1 = () => {
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2 flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
                 Template Five
-              </Link> */}
+              </Link>
             </div>
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
             <p className="text-[20px] mb-10">
