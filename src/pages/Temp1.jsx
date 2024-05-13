@@ -8,6 +8,15 @@ import { useRef } from "react";
 
 export const Temp1 = () => {
   const targetRef = useRef();
+
+  // product name text color
+  const [producttextone, setproducttextone] = useState("#fff");
+  const [producttexttwo, setproducttexttwo] = useState("#fff");
+
+  // product description text color
+  const [productdescriptionone, setproductdescriptionone] = useState("#fff");
+  const [productdescriptiontwo, setproductdescriptiontwo] = useState("#fff");
+
   const [priceBGone, setpriceBGone] = useState("#D83339");
   const [extraBGone, setextraBGone] = useState("#dde459");
   const [priceBGtwo, setpriceBGtwo] = useState("#D83339");
@@ -68,7 +77,7 @@ export const Temp1 = () => {
               >
                 Template One
               </Link>
-              <Link
+              {/* <Link
                 to="/template2"
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
@@ -91,7 +100,7 @@ export const Temp1 = () => {
                 className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2 flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
               >
                 Template Five
-              </Link>
+              </Link> */}
             </div>
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
             <p className="text-[20px] mb-10">
@@ -118,6 +127,49 @@ export const Temp1 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255) {
+                        setproducttextone("rgb(255,255,255)");
+                      } else {
+                        setproducttextone("rgb(" + r + "," + g + "," + b + ")");
+                      }
+                    }}
+                  />
+                </div>
               </div>
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
@@ -135,6 +187,52 @@ export const Temp1 = () => {
                     type="text"
                     placeholder="Font Size"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255) {
+                        setproductdescriptionone("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptionone(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -238,11 +336,15 @@ export const Temp1 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGone("rgb(" + r + "," + g + "," + b + ")");
-
-                      setcolorcodeproductpriceone(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                      if (r == 255) {
+                        setpriceBGone("rgb(255,255,255)");
+                        setcolorcodeproductpriceone("rgb(255,255,255)");
+                      } else {
+                        setpriceBGone("rgb(" + r + "," + g + "," + b + ")");
+                        setcolorcodeproductpriceone(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -347,11 +449,15 @@ export const Temp1 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGone("rgb(" + r + "," + g + "," + b + ")");
-
-                      setcolorcodeproductextraone(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                      if (r == 255 && g == 0 && b == 0) {
+                        setextraBGone("rgb(255,255,255)");
+                        setcolorcodeproductextraone("rgb(255,255,255)");
+                      } else {
+                        setextraBGone("rgb(" + r + "," + g + "," + b + ")");
+                        setcolorcodeproductextraone(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -388,6 +494,50 @@ export const Temp1 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && g == 0 && b == 0) {
+                        setproducttexttwo("rgb(255,255,255)");
+                      } else {
+                        setproducttexttwo("rgb(" + r + "," + g + "," + b + ")");
+                      }
+                    }}
+                  />
+                </div>
               </div>
 
               <div className="mb-5">
@@ -406,6 +556,51 @@ export const Temp1 = () => {
                     placeholder="Font Size"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+                      if (r == 255 && g == 0 && b == 0) {
+                        setproductdescriptiontwo("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptiontwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -508,10 +703,15 @@ export const Temp1 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGtwo("rgb(" + r + "," + g + "," + b + ")");
-                      setcolorcodeproductpricetwo(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                      if (r == 255 && g == 0 && b == 0) {
+                        setpriceBGtwo("rgb(255,255,255)");
+                        setcolorcodeproductpricetwo("rgb(255,255,255)");
+                      } else {
+                        setpriceBGtwo("rgb(" + r + "," + g + "," + b + ")");
+                        setcolorcodeproductpricetwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -616,11 +816,15 @@ export const Temp1 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGtwo("rgb(" + r + "," + g + "," + b + ")");
-
-                      setcolorcodeproductextratwo(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                      if (r == 255 && g == 0 && b == 0) {
+                        setextraBGtwo("rgb(255,255,255)");
+                        setcolorcodeproductextratwo("rgb(255,255,255)");
+                      } else {
+                        setextraBGtwo("rgb(" + r + "," + g + "," + b + ")");
+                        setcolorcodeproductextratwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -674,7 +878,11 @@ export const Temp1 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setAdPageColor("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && g == 0 && b == 0) {
+                        setAdPageColor("rgb(255,255,255)");
+                      } else {
+                        setAdPageColor("rgb(" + r + "," + g + "," + b + ")");
+                      }
                     }}
                   />
                 </div>
@@ -725,10 +933,20 @@ export const Temp1 = () => {
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttextone }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptionone }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
 
@@ -783,11 +1001,21 @@ export const Temp1 = () => {
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttexttwo }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
 
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptiontwo }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
                 <Draggable>

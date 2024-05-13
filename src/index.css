@@ -17,9 +17,14 @@ input,
 textarea {
   font-family: "Roboto", sans-serif;
 }
+.form-login .input-wrapper {
+  border-bottom: 1px solid #c4c4c4;
+  padding-bottom: 1rem;
+  margin-bottom: 2rem;
+}
 .product-image-added {
   width: unset !important;
-  height: 80% !important;
+  height: 100% !important;
   object-fit: unset !important;
   position: absolute;
   top: 50%;
@@ -72,7 +77,8 @@ textarea {
 
   background: -moz-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
@@ -94,7 +100,8 @@ textarea {
 
   background: -webkit-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
@@ -104,33 +111,39 @@ textarea {
   );
   background: -o-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #5d0060 95%,
+    #000 100%
   );
   background: -ms-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #5d0060 95%,
+    #000 100%
   );
   background: linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #5d0060 95%,
+    #000 100%
   );
 }
 
@@ -142,54 +155,64 @@ textarea {
   background: #fff;
   background: -moz-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #5d0060 95%,
+    #000 100%
   );
 
   background: -webkit-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #5d0060 95%,
+    #000 100%
   );
   background: -o-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #ff0000 95%,
+    #000 100%
   );
   background: -ms-linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #ff0000 95%,
+    #000 100%
   );
   background: linear-gradient(
     45deg,
-    #ff0000 0%,
+    #fff 0%,
+    #ff0000 5%,
     #fff500 16.05%,
     #05ff00 32.62%,
     #00fff0 50.75%,
     #0000ff 66.8%,
     #fa00ff 83.37%,
-    #ff0000 99.42%
+    #ff0000 95%,
+    #000 100%
   );
 }
 .tint-range input[type="range"]::-webkit-slider-thumb {

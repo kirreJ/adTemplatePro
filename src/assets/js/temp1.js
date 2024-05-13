@@ -27,8 +27,19 @@ export const temp1Logic = () => {
       } else if (getTypeName === "desc") {
         document.querySelector(".first-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".first-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        console.log(splitting);
+
+        if (splitting.length == 1) {
+          document.querySelector(".first-display span").textContent =
+            e.target.value;
+        } else {
+          document.querySelector(
+            ".first-display span"
+          ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+        }
       } else if (getTypeName === "extra") {
         if (e.target.value.length > 0) {
           document
