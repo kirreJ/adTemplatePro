@@ -266,7 +266,7 @@ export const Temp1 = () => {
                   />
                 </div>
                 <div className="flex items-center mt-3 mb-2 gap-3">
-                  <div
+                  {/* <div
                     onClick={(e) => {
                       setclippathpriceone(
                         `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
@@ -276,7 +276,7 @@ export const Temp1 = () => {
                     style={{
                       clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
                     }}
-                  ></div>
+                  ></div> */}
                   <div
                     onClick={(e) => {
                       setclippathpriceone(
@@ -379,7 +379,7 @@ export const Temp1 = () => {
                 </div>
 
                 <div className="flex items-center mt-3 mb-2 gap-3">
-                  <div
+                  {/* <div
                     onClick={(e) => {
                       setclippathextraone(
                         `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
@@ -389,7 +389,7 @@ export const Temp1 = () => {
                     style={{
                       clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
                     }}
-                  ></div>
+                  ></div> */}
                   <div
                     onClick={(e) => {
                       setclippathextraone(
@@ -633,7 +633,7 @@ export const Temp1 = () => {
                   />
                 </div>
                 <div className="flex items-center mt-3 mb-2 gap-3">
-                  <div
+                  {/* <div
                     onClick={(e) => {
                       setclippathpricetwo(
                         `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
@@ -643,7 +643,7 @@ export const Temp1 = () => {
                     style={{
                       clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
                     }}
-                  ></div>
+                  ></div> */}
 
                   <div
                     onClick={(e) => {
@@ -746,7 +746,7 @@ export const Temp1 = () => {
                 </div>
 
                 <div className="flex items-center mt-3 mb-2 gap-3">
-                  <div
+                  {/* <div
                     onClick={(e) => {
                       setclippathextratwo(
                         `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
@@ -756,7 +756,7 @@ export const Temp1 = () => {
                     style={{
                       clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
                     }}
-                  ></div>
+                  ></div> */}
                   <div
                     onClick={(e) => {
                       setclippathextratwo(

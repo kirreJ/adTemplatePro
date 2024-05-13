@@ -30,8 +30,6 @@ export const temp1Logic = () => {
         let pricevalue = e.target.value;
         let splitting = pricevalue.split(",");
 
-        console.log(splitting);
-
         if (splitting.length == 1) {
           document.querySelector(".first-display span").textContent =
             e.target.value;
@@ -78,8 +76,17 @@ export const temp1Logic = () => {
         document.querySelector(".second-display p").textContent =
           e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".second-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".second-display span").textContent =
+            e.target.value;
+        } else {
+          document.querySelector(
+            ".second-display span"
+          ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".second-display .extra-text").textContent =
           e.target.value;
