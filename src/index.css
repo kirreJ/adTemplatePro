@@ -257,3 +257,30 @@ textarea {
     filter: grayscale(100%);
   } */
 }
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.Toastify__progress-bar {
+  background: #000 !important;
+}
+.Toastify__progress-bar--bg {
+  background: #0000008c !important;
+}
+.Toastify__toast-body {
+  font-weight: bold;
+  color: #000;
+}
+
+.loader {
+  border: 4px solid #ffffffa0; /* Light grey */
+  border-top: 4px solid #fff; /* Blue */
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  animation: spin 2s linear infinite;
+}
+
+.animation-loading-area {
+  animation: loadertext 3s linear infinite;
+}

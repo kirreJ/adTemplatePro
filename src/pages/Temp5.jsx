@@ -5,7 +5,29 @@ import { temp2Logic } from "../assets/js/temp2";
 import Draggable from "react-draggable";
 import { usePDF } from "react-to-pdf";
 import { Link } from "react-router-dom";
+import { Tabs } from "../components/Tabs";
+
 export const Temp5 = () => {
+  // product name text color
+  const [producttextone, setproducttextone] = useState("#fff");
+  const [producttexttwo, setproducttexttwo] = useState("#fff");
+  const [producttextthird, setproducttextthird] = useState("#fff");
+  const [producttextfourth, setproducttextfourth] = useState("#fff");
+  const [producttextfifth, setproducttextfifth] = useState("#fff");
+  const [producttextsix, setproducttextsixth] = useState("#fff");
+
+  // product description text color
+  const [productdescriptionone, setproductdescriptionone] = useState("#fff");
+  const [productdescriptiontwo, setproductdescriptiontwo] = useState("#fff");
+  const [productdescriptionthird, setproductdescriptionthird] =
+    useState("#fff");
+  const [productdescriptionfourth, setproductdescriptionfourth] =
+    useState("#fff");
+  const [productdescriptionfifth, setproductdescriptionfifth] =
+    useState("#fff");
+  const [productdescriptionsixth, setproductdescriptionsixth] =
+    useState("#fff");
+
   const [priceBGone, setpriceBGone] = useState("#D83339");
   const [extraBGone, setextraBGone] = useState("#dde459");
   const [priceBGtwo, setpriceBGtwo] = useState("#D83339");
@@ -19,6 +41,9 @@ export const Temp5 = () => {
 
   const [priceBGfive, setpriceBGfive] = useState("#D83339");
   const [extraBGfive, setextraBGfive] = useState("#dde459");
+
+  const [priceBGsix, setpriceBGsixth] = useState("#D83339");
+  const [extraBGsix, setextraBGsixth] = useState("#dde459");
 
   const [AdPageColor, setAdPageColor] = useState("#fff");
 
@@ -43,6 +68,11 @@ export const Temp5 = () => {
   const [colorcodeproductextrafive, setcolorcodeproductextrafive] =
     useState("");
 
+  const [colorcodeproductpricesixth, setcolorcodeproductpricesixth] =
+    useState("");
+  const [colorcodeproductextrasixth, setcolorcodeproductextrasixth] =
+    useState("");
+
   // sizes area
 
   const [pricesizeone, setpricesizeone] = useState("");
@@ -59,6 +89,9 @@ export const Temp5 = () => {
 
   const [pricesizefive, setpricesizefive] = useState("");
   const [extrasizefive, setextrasizefive] = useState("");
+
+  const [pricesizesixth, setpricesizesixth] = useState("");
+  const [extrasizesixth, setextrasizesixth] = useState("");
 
   const [clippathextraone, setclippathextraone] = useState(
     "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
@@ -79,6 +112,10 @@ export const Temp5 = () => {
     "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
   );
 
+  const [clippathextrasix, setclippathextrasixth] = useState(
+    "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
+  );
+
   const [clippathpriceone, setclippathpriceone] = useState(
     "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
   );
@@ -94,6 +131,9 @@ export const Temp5 = () => {
   );
 
   const [clippathpricefive, setclippathpricefive] = useState(
+    "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
+  );
+  const [clippathpricesix, setclippathpricesixth] = useState(
     "polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0px 100%)"
   );
 
@@ -116,38 +156,7 @@ export const Temp5 = () => {
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
-            <div className="grid grid-cols-3 gap-2 mb-5">
-              <Link
-                to="/"
-                className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
-              >
-                Template One
-              </Link>
-              <Link
-                to="/template2"
-                className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
-              >
-                Template Two
-              </Link>
-              <Link
-                to="/template3"
-                className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2  flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
-              >
-                Template Three
-              </Link>
-              <Link
-                to="/template4"
-                className="border-[1px] border-[#F1A462] text-[#F1A462]  p-2 flex-1  font-bold rounded text-center hover:bg-[#F1A462] hover:text-[#000]"
-              >
-                Template Four
-              </Link>
-              <Link
-                to="/template5"
-                className="bg-[#F1A462] p-2 flex-1 font-bold rounded text-center"
-              >
-                Template Five
-              </Link>
-            </div>
+            <Tabs active={5} />
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
             <p className="text-[20px] mb-10">
               Now You can make your own add in realtime and can edit according
@@ -174,6 +183,49 @@ export const Temp5 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproducttextone("rgb(255,255,255)");
+                      } else {
+                        setproducttextone("rgb(" + r + "," + g + "," + b + ")");
+                      }
+                    }}
+                  />
+                </div>
               </div>
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
@@ -191,6 +243,51 @@ export const Temp5 = () => {
                     type="text"
                     placeholder="Font Size"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproductdescriptionone("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptiontwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -228,12 +325,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpriceone(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -245,6 +342,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpriceone(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpriceone(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -294,11 +413,11 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGone("rgb(" + r + "," + g + "," + b + ")");
-
-                      setcolorcodeproductpriceone(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                      if (r == 255 && b == 0 && g == 0) {
+                        setpriceBGone("rgb(255,255,255)");
+                      } else {
+                        setpriceBGone("rgb(" + r + "," + g + "," + b + ")");
+                      }
                     }}
                   />
                 </div>
@@ -335,12 +454,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextraone(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -352,6 +471,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextraone(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextraone(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -401,11 +542,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGone("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setextraBGone("rgb(255,255,255)");
 
-                      setcolorcodeproductextraone(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductextraone("rgb(255,255,255)");
+                      } else {
+                        setextraBGone("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductextraone(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -443,6 +590,49 @@ export const Temp5 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproducttexttwo("rgb(255,255,255)");
+                      } else {
+                        setproducttexttwo("rgb(" + r + "," + g + "," + b + ")");
+                      }
+                    }}
+                  />
+                </div>
               </div>
 
               <div className="mb-5">
@@ -462,6 +652,51 @@ export const Temp5 = () => {
                     placeholder="Font Size"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproductdescriptiontwo("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptiontwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -499,12 +734,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpricetwo(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -516,6 +751,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricetwo(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricetwo(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -565,11 +822,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGtwo("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setpriceBGtwo("rgb(255,255,255)");
 
-                      setcolorcodeproductpricetwo(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductpricetwo("rgb(255,255,255)");
+                      } else {
+                        setpriceBGtwo("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductpricetwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -605,12 +868,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextratwo(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -622,6 +885,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextratwo(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextratwo(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -671,11 +956,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGtwo("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setextraBGtwo("rgb(255,255,255)");
 
-                      setcolorcodeproductextratwo(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductextratwo("rgb(255,255,255)");
+                      } else {
+                        setextraBGtwo("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductextratwo(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -711,6 +1002,51 @@ export const Temp5 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproducttextthird("rgb(255,255,255)");
+                      } else {
+                        setproducttextthird(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
+                  />
+                </div>
               </div>
 
               <div className="mb-5">
@@ -729,6 +1065,51 @@ export const Temp5 = () => {
                     placeholder="Font Size"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproductdescriptionthird("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptionthird(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -765,12 +1146,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpricethird(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -782,6 +1163,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricethird(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricethird(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -831,11 +1234,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGthird("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setpriceBGthird("rgb(255,255,255)");
 
-                      setcolorcodeproductpricethird(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductpricethird("rgb(255,255,255)");
+                      } else {
+                        setpriceBGthird("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductpricethird(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -871,12 +1280,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextrathird(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -888,6 +1297,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextrathird(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextrathird(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -937,11 +1368,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGthird("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setextraBGthird("rgb(255,255,255)");
 
-                      setcolorcodeproductextrathird(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductextrathird("rgb(255,255,255)");
+                      } else {
+                        setextraBGthird("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductextrathird(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -957,7 +1394,7 @@ export const Temp5 = () => {
                 </label>
               </div>
             </div>
-            <div className="fourth  input-wrapper">
+            <div className="fourth input-wrapper">
               <h1 className="text-[30px] font-bold mb-4">Fourth Product</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
@@ -978,6 +1415,51 @@ export const Temp5 = () => {
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproducttextfourth("rgb(255,255,255)");
+                      } else {
+                        setproducttextfourth(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
+                  />
+                </div>
               </div>
 
               <div className="mb-5">
@@ -996,6 +1478,51 @@ export const Temp5 = () => {
                     placeholder="Font Size"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                  />
+                </div>
+                <div class="slider-custom tint-range">
+                  <input
+                    className="w-full mt-2"
+                    type="range"
+                    min="0"
+                    max="255"
+                    onChange={(event) => {
+                      // Derive lookup index from input element attributes
+                      var max = event.target.max;
+                      var min = event.target.min;
+                      var range = max - min;
+
+                      // Calculate current lookup index to fetch current and next colour
+                      var frac = event.target.value / event.target.max;
+                      var offset = (colorsSlider.length - 1) * frac;
+                      var index = Math.min(
+                        Math.floor(offset),
+                        colorsSlider.length - 2
+                      );
+
+                      // Extract current and next colour from current slider position
+                      var colorNext = colorsSlider[index + 1];
+                      var colorCurr = colorsSlider[index];
+                      var colorFrac = offset - index;
+
+                      // Linear interpolation utility used to compute blend between current and next colour
+                      function mix(from, to, frac) {
+                        return parseInt((to - from) * frac + from);
+                      }
+
+                      // Compute colour values for each channel
+                      var r = mix(colorCurr[0], colorNext[1], colorFrac);
+                      var g = mix(colorCurr[1], colorNext[1], colorFrac);
+                      var b = mix(colorCurr[2], colorNext[2], colorFrac);
+
+                      if (r == 255 && b == 0 && g == 0) {
+                        setproductdescriptionfourth("rgb(255,255,255)");
+                      } else {
+                        setproductdescriptionfourth(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
+                    }}
                   />
                 </div>
               </div>
@@ -1032,12 +1559,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpricefourth(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -1049,6 +1576,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricefourth(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricefourth(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -1098,11 +1647,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setpriceBGfourth("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setpriceBGfourth("rgb(255,255,255)");
 
-                      setcolorcodeproductpricefourth(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductpricefourth("rgb(255,255,255)");
+                      } else {
+                        setpriceBGfourth("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductpricefourth(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -1138,12 +1693,12 @@ export const Temp5 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextrafourth(
-                        `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`
+                        `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                     }}
-                    className="w-[45px] h-[45px] bg-[#F1A462]"
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
-                      clipPath: `polygon(79.9% 90.08%,50.38% 80%,21.12% 90.82%,21.59% 59.63%,2.26% 35.15%,32.06% 25.95%,49.37% 0%,67.33% 25.51%,97.35% 33.95%,78.65% 58.91%)`,
+                      clipPath: `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`,
                     }}
                   ></div>
                   <div
@@ -1155,6 +1710,28 @@ export const Temp5 = () => {
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextrafourth(
+                        `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`,
+                    }}
+                  ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathextrafourth(
+                        `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
+                      );
+                    }}
+                    className="w-[40px] h-[40px] bg-[#F1A462]"
+                    style={{
+                      clipPath: `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`,
                     }}
                   ></div>
                   <div
@@ -1204,11 +1781,17 @@ export const Temp5 = () => {
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
 
-                      setextraBGfourth("rgb(" + r + "," + g + "," + b + ")");
+                      if (r == 255 && b == 0 && g == 0) {
+                        setextraBGfourth("rgb(255,255,255)");
 
-                      setcolorcodeproductextrafourth(
-                        "rgb(" + r + "," + g + "," + b + ")"
-                      );
+                        setcolorcodeproductextrafourth("rgb(255,255,255)");
+                      } else {
+                        setextraBGfourth("rgb(" + r + "," + g + "," + b + ")");
+
+                        setcolorcodeproductextrafourth(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
+                      }
                     }}
                   />
                 </div>
@@ -1261,8 +1844,14 @@ export const Temp5 = () => {
                       var r = mix(colorCurr[0], colorNext[1], colorFrac);
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
-
-                      setAdPageColor("rgb(" + r + "," + g + "," + b + ")");
+                      console.log(r);
+                      console.log(g);
+                      console.log(b);
+                      if (r == 255 && b == 0 && g == 0 && b == 0 && g == 0) {
+                        setAdPageColor("rgb(255,255,255)");
+                      } else {
+                        setAdPageColor("rgb(" + r + "," + g + "," + b + ")");
+                      }
                     }}
                   />
                 </div>
@@ -1304,19 +1893,29 @@ export const Temp5 = () => {
         >
           <img src={header} alt="" />
           <div className="ad-img-area ad-img-area-temp-2  gap-2 flex-1">
-            <div className="grid grid-cols-2 mb-1 gap-1">
-              <div className="h-[450px] first-display relative">
+            <div className="grid grid-cols-6 mb-1 gap-1">
+              <div className="h-[468px] col-span-3 first-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[450px] object-cover"
+                  className="w-full h-[468px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttextone }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptionone }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
                 <Draggable>
@@ -1327,15 +1926,40 @@ export const Temp5 = () => {
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpriceone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathpriceone ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathpriceone ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    }`}
+                    }
+                    
+                    ${
+                      clippathpriceone ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathpriceone ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     240$
                   </span>
@@ -1348,32 +1972,67 @@ export const Temp5 = () => {
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute extra-text   top-5 left-0 px-3 py-3 rounded-tl-none rounded-bl-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathextraone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathextraone ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathextraone ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    } `}
+                    }
+                    
+                    ${
+                      clippathextraone ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathextraone ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     <p>Extra Text</p>
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[450px] second-display relative">
+              <div className="h-[468px] col-span-3  second-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[450px] object-cover"
+                  className="w-full h-[468px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttexttwo }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptiontwo }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
                 <Draggable>
@@ -1384,15 +2043,40 @@ export const Temp5 = () => {
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricetwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathpricetwo ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathpricetwo ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    }`}
+                    }
+                    
+                    ${
+                      clippathpricetwo ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathpricetwo ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     240$
                   </span>
@@ -1405,32 +2089,67 @@ export const Temp5 = () => {
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute extra-text   top-5 left-0 px-3 py-3 rounded-tl-none rounded-bl-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathextratwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathextratwo ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathextratwo ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    } `}
+                    }
+                    
+                    ${
+                      clippathextratwo ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathextratwo ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     <p>Extra Text</p>
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[450px] third-display relative">
+              <div className="h-[468px] col-span-3  third-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[450px] object-cover"
+                  className="w-full h-[468px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttextthird }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptionthird }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
                 <Draggable>
@@ -1441,15 +2160,40 @@ export const Temp5 = () => {
                       fontSize:
                         pricesizethird == "" ? "30px" : `${pricesizethird}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricethird ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathpricethird ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathpricethird ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    }`}
+                    }
+                    
+                    ${
+                      clippathpricethird ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathpricethird ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     240$
                   </span>
@@ -1462,32 +2206,68 @@ export const Temp5 = () => {
                       fontSize:
                         extrasizethird == "" ? "30px" : `${extrasizethird}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute extra-text   top-5 left-0 px-3 py-3 rounded-tl-none rounded-bl-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathextrathird ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathextrathird ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathextrathird ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    } `}
+                    }
+                    
+                    ${
+                      clippathextrathird ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathextrathird ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     <p>Extra Text</p>
                   </div>
                 </Draggable>
               </div>
-              <div className="h-[450px] fourth-display relative">
+
+              <div className="h-[468px] col-span-3 fourth-display relative">
                 <img
                   src={product}
                   alt=""
-                  className="w-full h-[450px] object-cover"
+                  className="w-full h-[468px] object-cover"
                 />
                 <div className="absolute bottom-3 left-3">
                   <Draggable>
-                    <h1 className="text-[#fff] font-bold">Product Name</h1>
+                    <h1
+                      style={{ color: producttextfourth }}
+                      className="text-[#fff] font-bold"
+                    >
+                      Product Name
+                    </h1>
                   </Draggable>
                   <Draggable>
-                    <p className="text-[#fff]">Product Description</p>
+                    <p
+                      style={{ color: productdescriptionfourth }}
+                      className="text-[#fff]"
+                    >
+                      Product Description
+                    </p>
                   </Draggable>
                 </div>
                 <Draggable>
@@ -1498,15 +2278,40 @@ export const Temp5 = () => {
                       fontSize:
                         pricesizefourth == "" ? "30px" : `${pricesizefourth}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricefourth ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathpricefourth ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathpricefourth ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    }`}
+                    }
+                    
+                    ${
+                      clippathpricefourth ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathpricefourth ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     240$
                   </span>
@@ -1519,15 +2324,40 @@ export const Temp5 = () => {
                       fontSize:
                         extrasizefourth == "" ? "30px" : `${extrasizefourth}px`,
                     }}
-                    className={`absolute   top-5 left-0 px-3 py-1  text-[#fff] font-bold text-[25px] rounded-lg   extra-text   ${
+                    className={`absolute extra-text   top-5 left-0 px-3 py-3 rounded-tl-none rounded-bl-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab  ${
                       clippathextrafourth ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
-                    }  ${
+                    } 
+                    
+                    ${
+                      clippathextrafourth ==
+                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                      "!pt-2 !pb-5"
+                    } 
+                    
+                    
+                    
+
+                    
+                    ${
                       clippathextrafourth ==
                         "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
                       "!p-[30px]"
-                    } `}
+                    }
+                    
+                    ${
+                      clippathextrafourth ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    ${
+                      clippathextrafourth ==
+                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                      "!pt-7 !pb-2"
+                    }
+                    
+                    `}
                   >
                     <p>Extra Text</p>
                   </div>
@@ -1535,10 +2365,10 @@ export const Temp5 = () => {
               </div>
             </div>
           </div>
-          <h1 className="w-full py-2 footer-content font-bold bg-[#D83339] text-[#fff] text-center">
-            This is the footer text
-          </h1>
         </div>
+        <h1 className="w-full py-2 footer-content font-bold bg-[#D83339] text-[#fff] text-center">
+          This is the footer text
+        </h1>
       </div>
     </div>
   );

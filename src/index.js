@@ -7,27 +7,63 @@ import { Temp2 } from "./pages/Temp2";
 import { Temp3 } from "./pages/Temp3";
 import { Temp4 } from "./pages/Temp4";
 import { Temp5 } from "./pages/Temp5";
+import { Login } from "./pages/Login";
+import { Signup } from "./pages/Signup";
+import ProtectedRoute from "./components/ProtectedRoute";
+import AnimationComponent from "./pages/AnimationComponent";
 
 const router = createBrowserRouter([
   {
+    path: "/animation",
+    element: <AnimationComponent />,
+  },
+  {
     path: "/",
-    element: <Temp1 />,
+    element: <Login />,
+  },
+  {
+    path: "/signup",
+    element: <Signup />,
+  },
+  {
+    path: "/template1",
+    element: (
+      // <ProtectedRoute>
+      <Temp1 />
+      // </ProtectedRoute>
+    ),
   },
   {
     path: "/template2",
-    element: <Temp2 />,
+    element: (
+      // <ProtectedRoute>
+      <Temp2 />
+      // </ProtectedRoute>
+    ),
   },
   {
     path: "/template3",
-    element: <Temp3 />,
+    element: (
+      // <ProtectedRoute>
+      <Temp3 />
+      // </ProtectedRoute>
+    ),
   },
   {
     path: "/template4",
-    element: <Temp4 />,
+    element: (
+      // <ProtectedRoute>
+      <Temp4 />
+      // </ProtectedRoute>
+    ),
   },
   {
     path: "/template5",
-    element: <Temp5 />,
+    element: (
+      // <ProtectedRoute>
+      <Temp5 />
+      // </ProtectedRoute>
+    ),
   },
 ]);
 
