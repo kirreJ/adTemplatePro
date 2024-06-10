@@ -13,17 +13,25 @@ import ProtectedRoute from "./components/ProtectedRoute";
 import AnimationComponent from "./pages/AnimationComponent";
 
 const router = createBrowserRouter([
-  {
-    path: "/animation",
-    element: <AnimationComponent />,
-  },
+  // {
+  //   path: "/animation",
+  //   element: <AnimationComponent />,
+  // },
+  // {
+  //   path: "/",
+  //   element: <Login />,
+  // },
+  // {
+  //   path: "/signup",
+  //   element: <Signup />,
+  // },
   {
     path: "/",
-    element: <Login />,
-  },
-  {
-    path: "/signup",
-    element: <Signup />,
+    element: (
+      // <ProtectedRoute>
+      <Temp1 />
+      // </ProtectedRoute>
+    ),
   },
   {
     path: "/template1",
