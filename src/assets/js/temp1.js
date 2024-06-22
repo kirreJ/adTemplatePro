@@ -34,9 +34,19 @@ export const temp1Logic = () => {
           document.querySelector(".first-display span").textContent =
             e.target.value;
         } else {
-          document.querySelector(
-            ".first-display span"
-          ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          let splitmore = splitting[1].split(" ");
+          console.log(splitting);
+          console.log(splitmore);
+
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".first-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".first-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
         }
       } else if (getTypeName === "extra") {
         if (e.target.value.length > 0) {

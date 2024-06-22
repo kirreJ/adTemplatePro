@@ -27,8 +27,24 @@ export const temp2Logic = () => {
       } else if (getTypeName === "desc") {
         document.querySelector(".first-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".first-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".first-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".first-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".first-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".first-display .extra-text").textContent =
           e.target.value;
@@ -68,8 +84,24 @@ export const temp2Logic = () => {
         document.querySelector(".second-display p").textContent =
           e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".second-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".second-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".second-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".second-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".second-display .extra-text").textContent =
           e.target.value;
@@ -108,8 +140,24 @@ export const temp2Logic = () => {
       } else if (getTypeName === "desc") {
         document.querySelector(".third-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".third-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".third-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".third-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".third-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".third-display .extra-text").textContent =
           e.target.value;
@@ -149,8 +197,24 @@ export const temp2Logic = () => {
         document.querySelector(".fourth-display p").textContent =
           e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".fourth-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".fourth-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".fourth-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".fourth-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".fourth-display .extra-text").textContent =
           e.target.value;
@@ -189,8 +253,24 @@ export const temp2Logic = () => {
       } else if (getTypeName === "desc") {
         document.querySelector(".fifth-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".fifth-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".fifth-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".fifth-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".fifth-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".fifth-display .extra-text").textContent =
           e.target.value;
@@ -228,8 +308,24 @@ export const temp2Logic = () => {
       } else if (getTypeName === "desc") {
         document.querySelector(".six-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
-        document.querySelector(".six-display span").textContent =
-          e.target.value;
+        let pricevalue = e.target.value;
+        let splitting = pricevalue.split(",");
+
+        if (splitting.length == 1) {
+          document.querySelector(".six-display span").textContent =
+            e.target.value;
+        } else {
+          let splitmore = splitting[1].split(" ");
+          if (splitmore.length == 1) {
+            document.querySelector(
+              ".six-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
+          } else {
+            document.querySelector(
+              ".six-display span"
+            ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
+          }
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".six-display .extra-text").textContent =
           e.target.value;
