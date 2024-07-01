@@ -283,7 +283,7 @@ export const Temp4 = () => {
                       if (r == 255 && b == 0 && g == 0) {
                         setproductdescriptionone("rgb(255,255,255)");
                       } else {
-                        setproductdescriptiontwo(
+                        setproductdescriptionone(
                           "rgb(" + r + "," + g + "," + b + ")"
                         );
                       }
@@ -309,6 +309,10 @@ export const Temp4 = () => {
                     value={colorcodeproductpriceone}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpriceone(e.target.value);
+                      setpriceBGone(e.target.value);
+                    }}
                   />
 
                   <input
@@ -412,11 +416,14 @@ export const Temp4 = () => {
                       var r = mix(colorCurr[0], colorNext[1], colorFrac);
                       var g = mix(colorCurr[1], colorNext[1], colorFrac);
                       var b = mix(colorCurr[2], colorNext[2], colorFrac);
-
                       if (r == 255 && b == 0 && g == 0) {
                         setpriceBGone("rgb(255,255,255)");
+                        setcolorcodeproductpriceone("rgb(255,255,255)");
                       } else {
                         setpriceBGone("rgb(" + r + "," + g + "," + b + ")");
+                        setcolorcodeproductpriceone(
+                          "rgb(" + r + "," + g + "," + b + ")"
+                        );
                       }
                     }}
                   />
@@ -439,6 +446,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextraone}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextraone(e.target.value);
+                      setextraBGone(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -718,8 +729,11 @@ export const Temp4 = () => {
                     value={colorcodeproductpricetwo}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpricetwo(e.target.value);
+                      setpriceBGtwo(e.target.value);
+                    }}
                   />
-
                   <input
                     type="text"
                     placeholder="Price Size"
@@ -853,6 +867,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextratwo}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextratwo(e.target.value);
+                      setextraBGtwo(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -1130,6 +1148,10 @@ export const Temp4 = () => {
                     value={colorcodeproductpricethird}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpricethird(e.target.value);
+                      setpriceBGthird(e.target.value);
+                    }}
                   />
 
                   <input
@@ -1265,6 +1287,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextrathird}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextrathird(e.target.value);
+                      setextraBGthird(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -1543,6 +1569,10 @@ export const Temp4 = () => {
                     value={colorcodeproductpricefourth}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpricefourth(e.target.value);
+                      setpriceBGfourth(e.target.value);
+                    }}
                   />
 
                   <input
@@ -1678,6 +1708,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextrafourth}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextrafourth(e.target.value);
+                      setextraBGfourth(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -1955,6 +1989,10 @@ export const Temp4 = () => {
                     value={colorcodeproductpricefive}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpricefive(e.target.value);
+                      setpriceBGfive(e.target.value);
+                    }}
                   />
 
                   <input
@@ -2090,6 +2128,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextrafive}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextrafive(e.target.value);
+                      setextraBGfive(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -2368,6 +2410,10 @@ export const Temp4 = () => {
                     value={colorcodeproductpricesixth}
                     placeholder="Color Code"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductpricesixth(e.target.value);
+                      setpriceBGsixth(e.target.value);
+                    }}
                   />
 
                   <input
@@ -2503,6 +2549,10 @@ export const Temp4 = () => {
                     placeholder="Color Code"
                     value={colorcodeproductextrasixth}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
+                    onChange={(e) => {
+                      setcolorcodeproductextrasixth(e.target.value);
+                      setextraBGsixth(e.target.value);
+                    }}
                   />
                   <input
                     type="text"
@@ -2750,17 +2800,47 @@ export const Temp4 = () => {
                       clipPath: clippathpriceone,
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
+                      paddingBottom:
+                        clippathpriceone ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizeone) > 50
+                                ? `${pricesizeone / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpriceone ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizeone) > 50
+                                ? `${pricesizeone / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpriceone ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizeone) > 40
+                                ? `${pricesizeone / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpriceone ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizeone) > 40
+                                ? `${pricesizeone / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpriceone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpriceone ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2"
                     } 
                     
                     
@@ -2776,12 +2856,12 @@ export const Temp4 = () => {
                     ${
                       clippathpriceone ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      " !pb-2"
                     }
                     ${
                       clippathpriceone ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -2867,17 +2947,47 @@ export const Temp4 = () => {
                       clipPath: clippathpricetwo,
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
+                      paddingBottom:
+                        clippathpricetwo ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizetwo) > 50
+                                ? `${pricesizetwo / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpricetwo ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizetwo) > 50
+                                ? `${pricesizetwo / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpricetwo ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizetwo) > 40
+                                ? `${pricesizetwo / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpricetwo ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizetwo) > 40
+                                ? `${pricesizetwo / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricetwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpricetwo ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2 "
                     } 
                     
                     
@@ -2893,12 +3003,12 @@ export const Temp4 = () => {
                     ${
                       clippathpricetwo ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     ${
                       clippathpricetwo ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -2984,17 +3094,48 @@ export const Temp4 = () => {
                       clipPath: clippathpricethird,
                       fontSize:
                         pricesizethird == "" ? "30px" : `${pricesizethird}px`,
+
+                      paddingBottom:
+                        clippathpricethird ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizethird) > 50
+                                ? `${pricesizethird / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpricethird ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizethird) > 50
+                                ? `${pricesizethird / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpricethird ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizethird) > 40
+                                ? `${pricesizethird / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpricethird ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizethird) > 40
+                                ? `${pricesizethird / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricethird ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpricethird ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2"
                     } 
                     
                     
@@ -3010,12 +3151,12 @@ export const Temp4 = () => {
                     ${
                       clippathpricethird ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     ${
                       clippathpricethird ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -3102,17 +3243,47 @@ export const Temp4 = () => {
                       clipPath: clippathpricefourth,
                       fontSize:
                         pricesizefourth == "" ? "30px" : `${pricesizefourth}px`,
+                      paddingBottom:
+                        clippathpricefourth ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizefourth) > 50
+                                ? `${pricesizefourth / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpricefourth ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizefourth) > 50
+                                ? `${pricesizefourth / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpricefourth ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizefourth) > 40
+                                ? `${pricesizefourth / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpricefourth ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizefourth) > 40
+                                ? `${pricesizefourth / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricefourth ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpricefourth ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2"
                     } 
                     
                     
@@ -3128,12 +3299,12 @@ export const Temp4 = () => {
                     ${
                       clippathpricefourth ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     ${
                       clippathpricefourth ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -3219,17 +3390,47 @@ export const Temp4 = () => {
                       clipPath: clippathpricefive,
                       fontSize:
                         pricesizefive == "" ? "30px" : `${pricesizefive}px`,
+                      paddingBottom:
+                        clippathpricefive ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizefive) > 50
+                                ? `${pricesizefive / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpricefive ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizefive) > 50
+                                ? `${pricesizefive / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpricefive ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizefive) > 40
+                                ? `${pricesizefive / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpricefive ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizefive) > 40
+                                ? `${pricesizefive / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricefive ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpricefive ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2"
                     } 
                     
                     
@@ -3245,12 +3446,12 @@ export const Temp4 = () => {
                     ${
                       clippathpricefive ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     ${
                       clippathpricefive ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -3336,17 +3537,47 @@ export const Temp4 = () => {
                       clipPath: clippathpricesix,
                       fontSize:
                         pricesizesixth == "" ? "30px" : `${pricesizesixth}px`,
+                      paddingBottom:
+                        clippathpricesix ==
+                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
+                          ? `${
+                              Number(pricesizesixth) > 50
+                                ? `${pricesizesixth / 2}px`
+                                : `20px`
+                            }`
+                          : clippathpricesix ==
+                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
+                            `${
+                              Number(pricesizesixth) > 50
+                                ? `${pricesizesixth / 2}px`
+                                : `20px`
+                            }`,
+                      paddingTop:
+                        clippathpricesix ==
+                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
+                          ? `${
+                              Number(pricesizesixth) > 40
+                                ? `${pricesizesixth / 1.5}px`
+                                : `30px`
+                            }`
+                          : clippathpricesix ==
+                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
+                            `${
+                              Number(pricesizesixth) > 40
+                                ? `${pricesizesixth / 1.5}px`
+                                : `30px`
+                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpricesix ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
+                      "!pt-2"
                     } 
                     
                     ${
                       clippathpricesix ==
                         "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
+                      "!pt-2"
                     } 
                     
                     
@@ -3362,12 +3593,12 @@ export const Temp4 = () => {
                     ${
                       clippathpricesix ==
                         "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     ${
                       clippathpricesix ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
+                      "!pb-2"
                     }
                     
                     `}
@@ -3378,8 +3609,8 @@ export const Temp4 = () => {
                 <Draggable>
                   <div
                     style={{
-                      background: extraBGfive,
-                      clipPath: clippathextrafive,
+                      background: extraBGsix,
+                      clipPath: clippathextrasix,
                       fontSize:
                         extrasizesixth == "" ? "30px" : `${extrasizesixth}px`,
                     }}
