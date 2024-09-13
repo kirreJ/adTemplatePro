@@ -28,6 +28,10 @@ export const temp1Logic = () => {
         document.querySelector(".first-display p").textContent = e.target.value;
       } else if (getTypeName === "price") {
         let pricevalue = e.target.value;
+
+
+
+        
         let splitting = pricevalue.split(",");
 
         if (splitting.length == 1) {
@@ -35,8 +39,6 @@ export const temp1Logic = () => {
             e.target.value;
         } else {
           let splitmore = splitting[1].split(" ");
-          console.log(splitting);
-          console.log(splitmore);
 
           if (splitmore.length == 1) {
             document.querySelector(
@@ -48,6 +50,19 @@ export const temp1Logic = () => {
             ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
           }
         }
+
+
+        if(document.querySelector(".first-display span").classList.contains('star')){
+          let totallength=document.querySelector(".first-display span").textContent.length
+
+          document.querySelector(".first-display span").style.paddingLeft=`${totallength*10}px`
+          document.querySelector(".first-display span").style.paddingRight=`${totallength*10}px`
+
+          document.querySelector(".first-display span").style.paddingTop=`${totallength*12}px`
+          document.querySelector(".first-display span").style.paddingBottom=`${totallength*12}px`  
+        }
+
+
       } else if (getTypeName === "extra") {
         if (e.target.value.length > 0) {
           document
@@ -60,6 +75,20 @@ export const temp1Logic = () => {
         }
         document.querySelector(".first-display .extra-text p").textContent =
           e.target.value;
+
+          if(document.querySelector(".first-display .extra-text").classList.contains('star')){
+            let totallength=document.querySelector(".first-display .extra-text p").textContent.length
+
+            document.querySelector(".first-display .extra-text").style.paddingLeft=`${totallength*10}px`
+            document.querySelector(".first-display .extra-text").style.paddingRight=`${totallength*10}px`
+  
+            document.querySelector(".first-display .extra-text").style.paddingTop=`${totallength*12}px`
+            document.querySelector(".first-display .extra-text").style.paddingBottom=`${totallength*12}px`  
+          }
+
+     
+
+
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
         let getTypeNameLocal = previousElement.getAttribute("get-type-name");
@@ -107,8 +136,21 @@ export const temp1Logic = () => {
             ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
           }
         }
+
+
+
+        if(document.querySelector(".second-display span").classList.contains('star')){
+          let totallength=document.querySelector(".second-display span").textContent.length
+
+          document.querySelector(".second-display span").style.paddingLeft=`${totallength*10}px`
+          document.querySelector(".second-display span").style.paddingRight=`${totallength*10}px`
+
+          document.querySelector(".second-display span").style.paddingTop=`${totallength*12}px`
+          document.querySelector(".second-display span").style.paddingBottom=`${totallength*12}px`  
+        }
+
       } else if (getTypeName === "extra") {
-        document.querySelector(".second-display .extra-text").textContent =
+        document.querySelector(".second-display .extra-text p").textContent =
           e.target.value;
 
         if (e.target.value.length > 0) {
@@ -120,6 +162,17 @@ export const temp1Logic = () => {
             .querySelector(".second-display .extra-text")
             .classList.add("hidden");
         }
+
+        if(document.querySelector(".second-display .extra-text").classList.contains('star')){
+          let totallength=document.querySelector(".second-display .extra-text p").textContent.length
+
+          document.querySelector(".second-display .extra-text").style.paddingLeft=`${totallength*10}px`
+          document.querySelector(".second-display .extra-text").style.paddingRight=`${totallength*10}px`
+
+          document.querySelector(".second-display .extra-text").style.paddingTop=`${totallength*12}px`
+          document.querySelector(".second-display .extra-text").style.paddingBottom=`${totallength*12}px`  
+        }
+
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
         let getTypeNameLocal = previousElement.getAttribute("get-type-name");

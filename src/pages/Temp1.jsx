@@ -3,7 +3,6 @@ import header from "../assets/img/header.png";
 import product from "../assets/img/product.png";
 import { temp1Logic } from "../assets/js/temp1";
 import Draggable from "react-draggable";
-import { Link } from "react-router-dom";
 import { useRef } from "react";
 import { Tabs } from "../components/Tabs";
 
@@ -1312,7 +1311,7 @@ export const Temp1 = () => {
                                 : `30px`
                             }`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${clippathpriceone == "star" && "star"} font-bold text-[30px] rounded-lg cursor-grab ${
                       clippathpriceone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       `!pt-2`
@@ -1342,7 +1341,7 @@ export const Temp1 = () => {
                       "!pb-2"
                     }
 
-                    ${clippathpriceone == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                   
                     
                     `}
                   >
@@ -1359,7 +1358,7 @@ export const Temp1 = () => {
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text  ${
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${clippathextraone=="star"&&'star'}  ${
                       clippathextraone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1392,7 +1391,7 @@ export const Temp1 = () => {
                       "!pt-7 !pb-2"
                     }
                     
-                    ${clippathextraone == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                    
                     
                     `}
 
@@ -1465,7 +1464,11 @@ export const Temp1 = () => {
                                 : `30px`
                             }`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab ${
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab 
+                      
+                       ${clippathpricetwo == "star" && "star"}
+                      
+                      ${
                       clippathpricetwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 "
@@ -1497,7 +1500,7 @@ export const Temp1 = () => {
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pb-2"
                     }
-                      ${clippathpricetwo == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                     
                     `}
                   >
                     240$
@@ -1512,7 +1515,11 @@ export const Temp1 = () => {
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text  ${
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text
+                      
+                      ${clippathextratwo == "star" && "star"}
+                      
+                      ${
                       clippathextratwo ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1544,7 +1551,7 @@ export const Temp1 = () => {
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pt-7 !pb-2"
                     }
-                    ${clippathextratwo == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                    
                     
                     `}
 
