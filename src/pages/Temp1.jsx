@@ -69,6 +69,12 @@ export const Temp1 = () => {
   return (
     <div className="grid overflow-hidden grid-cols-[1fr_793.7007874px] print_me_grid">
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
+
+  <svg class="svg absolute -left-[100%] -top-[100%]">
+<clipPath id="my-clip-path" clipPathUnits="objectBoundingBox"><path d="M0.501,0.769 L0.367,1 l0,-0.268,-0.232,0.134 L0.268,0.635 l-0.268,0 L0.232,0.501,0.001,0.367 l0.268,0,-0.134,-0.232 L0.367,0.268 l0,-0.268 L0.501,0.232,0.635,0.001 l0,0.268,0.232,-0.134 L0.733,0.367 l0.268,0 L0.769,0.501 l0.232,0.134,-0.268,0,0.134,0.232 L0.635,0.733 l0,0.268"></path></clipPath>
+</svg>
+
+
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
             <Tabs active={1} />
@@ -295,6 +301,67 @@ export const Temp1 = () => {
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`,
                     }}
                   ></div>
+
+                  <div
+                    onClick={(e) => {
+                      setclippathpriceone(`star`);
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="50px"
+                      height="55px"
+                      viewBox="0 0 97 101"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2011_14)">
+                        <circle
+                          cx="48.8943"
+                          cy="50.3063"
+                          r="31"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M0.204904 50.4243L21.6809 37.4038L22.2189 62.5128L0.204904 50.4243Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M96.4709 47.801L75.0676 60.9406L74.39 35.835L96.4709 47.801Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M47.3943 1.3063L59.9516 23.0563H34.8369L47.3943 1.3063Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M50.5552 98.3864L37.8771 76.7065L62.9915 76.567L50.5552 98.3864Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M14.991 16.4429L39.2375 22.9893L21.4448 40.7142L14.991 16.4429Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M84.6906 83.0278L60.4081 76.6162L78.102 58.7927L84.6906 83.0278Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M82.8843 15.7958L75.8199 39.8965L58.4802 21.7282L82.8843 15.7958Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M13.9634 84.8783L20.8938 60.7387L38.3341 78.8104L13.9634 84.8783Z"
+                          fill="#F1A462"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2011_14">
+                          <rect width="97" height="101" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </div>
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -434,6 +501,68 @@ export const Temp1 = () => {
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`,
                     }}
                   ></div>
+
+                  <div
+                    onClick={(e) => {
+                      setclippathextraone(`star`);
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="50px"
+                      height="55px"
+                      viewBox="0 0 97 101"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2011_14)">
+                        <circle
+                          cx="48.8943"
+                          cy="50.3063"
+                          r="31"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M0.204904 50.4243L21.6809 37.4038L22.2189 62.5128L0.204904 50.4243Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M96.4709 47.801L75.0676 60.9406L74.39 35.835L96.4709 47.801Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M47.3943 1.3063L59.9516 23.0563H34.8369L47.3943 1.3063Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M50.5552 98.3864L37.8771 76.7065L62.9915 76.567L50.5552 98.3864Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M14.991 16.4429L39.2375 22.9893L21.4448 40.7142L14.991 16.4429Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M84.6906 83.0278L60.4081 76.6162L78.102 58.7927L84.6906 83.0278Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M82.8843 15.7958L75.8199 39.8965L58.4802 21.7282L82.8843 15.7958Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M13.9634 84.8783L20.8938 60.7387L38.3341 78.8104L13.9634 84.8783Z"
+                          fill="#F1A462"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2011_14">
+                          <rect width="97" height="101" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </div>
+
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -714,6 +843,66 @@ export const Temp1 = () => {
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`,
                     }}
                   ></div>
+                  <div
+                    onClick={(e) => {
+                      setclippathpricetwo(`star`);
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="50px"
+                      height="55px"
+                      viewBox="0 0 97 101"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2011_14)">
+                        <circle
+                          cx="48.8943"
+                          cy="50.3063"
+                          r="31"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M0.204904 50.4243L21.6809 37.4038L22.2189 62.5128L0.204904 50.4243Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M96.4709 47.801L75.0676 60.9406L74.39 35.835L96.4709 47.801Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M47.3943 1.3063L59.9516 23.0563H34.8369L47.3943 1.3063Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M50.5552 98.3864L37.8771 76.7065L62.9915 76.567L50.5552 98.3864Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M14.991 16.4429L39.2375 22.9893L21.4448 40.7142L14.991 16.4429Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M84.6906 83.0278L60.4081 76.6162L78.102 58.7927L84.6906 83.0278Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M82.8843 15.7958L75.8199 39.8965L58.4802 21.7282L82.8843 15.7958Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M13.9634 84.8783L20.8938 60.7387L38.3341 78.8104L13.9634 84.8783Z"
+                          fill="#F1A462"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2011_14">
+                          <rect width="97" height="101" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </div>
                 </div>
                 <div class="slider-custom tint-range">
                   <input
@@ -852,6 +1041,68 @@ export const Temp1 = () => {
                       clipPath: `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`,
                     }}
                   ></div>
+
+                  <div
+                    onClick={(e) => {
+                      setclippathextratwo(`star`);
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="50px"
+                      height="55px"
+                      viewBox="0 0 97 101"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <g clip-path="url(#clip0_2011_14)">
+                        <circle
+                          cx="48.8943"
+                          cy="50.3063"
+                          r="31"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M0.204904 50.4243L21.6809 37.4038L22.2189 62.5128L0.204904 50.4243Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M96.4709 47.801L75.0676 60.9406L74.39 35.835L96.4709 47.801Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M47.3943 1.3063L59.9516 23.0563H34.8369L47.3943 1.3063Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M50.5552 98.3864L37.8771 76.7065L62.9915 76.567L50.5552 98.3864Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M14.991 16.4429L39.2375 22.9893L21.4448 40.7142L14.991 16.4429Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M84.6906 83.0278L60.4081 76.6162L78.102 58.7927L84.6906 83.0278Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M82.8843 15.7958L75.8199 39.8965L58.4802 21.7282L82.8843 15.7958Z"
+                          fill="#F1A462"
+                        />
+                        <path
+                          d="M13.9634 84.8783L20.8938 60.7387L38.3341 78.8104L13.9634 84.8783Z"
+                          fill="#F1A462"
+                        />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_2011_14">
+                          <rect width="97" height="101" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </div>
+
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -1027,7 +1278,7 @@ export const Temp1 = () => {
                   <span
                     style={{
                       background: priceBGone,
-                      clipPath: clippathpriceone,
+                      clipPath: clippathpriceone!="star"?clippathpriceone:"url(#my-clip-path)",
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                       paddingBottom:
@@ -1090,17 +1341,21 @@ export const Temp1 = () => {
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pb-2"
                     }
+
+                    ${clippathpriceone == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
                     
                     `}
                   >
                     200$
                   </span>
                 </Draggable>
+
+                
                 <Draggable>
                   <div
                     style={{
                       background: extraBGone,
-                      clipPath: clippathextraone,
+                      clipPath: clippathextraone!="star"?clippathextraone:"url(#my-clip-path)",
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
@@ -1135,7 +1390,13 @@ export const Temp1 = () => {
                       clippathextraone ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pt-7 !pb-2"
-                    } `}
+                    }
+                    
+                    ${clippathextraone == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                    
+                    `}
+
+                    
                   >
                     <p>Extra Text</p>
                   </div>
@@ -1170,7 +1431,7 @@ export const Temp1 = () => {
                   <span
                     style={{
                       background: priceBGtwo,
-                      clipPath: clippathpricetwo,
+                      clipPath: clippathpricetwo!="star"?clippathpricetwo:"url(#my-clip-path)",
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
                       paddingBottom:
@@ -1236,7 +1497,7 @@ export const Temp1 = () => {
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pb-2"
                     }
-                    
+                      ${clippathpricetwo == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
                     `}
                   >
                     240$
@@ -1247,7 +1508,7 @@ export const Temp1 = () => {
                   <div
                     style={{
                       background: extraBGtwo,
-                      clipPath: clippathextratwo,
+                      clipPath: clippathextratwo!="star"?clippathextratwo:"url(#my-clip-path)",
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
@@ -1282,7 +1543,12 @@ export const Temp1 = () => {
                       clippathextratwo ==
                         "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
                       "!pt-7 !pb-2"
-                    } `}
+                    }
+                    ${clippathextratwo == "star" && "!pb-[55px] !pt-[55px] !pl-[50px] pr-[50px]"}
+                    
+                    `}
+
+                    
                   >
                     <p>Extra Text</p>
                   </div>
