@@ -1,3 +1,37 @@
+export const updateStar = (element) => {
+  let totallength=document.querySelector(element).textContent.length
+
+  document.querySelector(element).style.paddingLeft=`${totallength*10}px`
+  document.querySelector(element).style.paddingRight=`${totallength*10}px`
+
+  document.querySelector(element).style.paddingTop=`${totallength*12}px`
+  document.querySelector(element).style.paddingBottom=`${totallength*12}px`  
+}
+export const updateRectangle = (element) => {
+  document.querySelector(element).style.paddingLeft="0.75rem"
+  document.querySelector(element).style.paddingRight="0.75rem"
+
+  document.querySelector(element).style.paddingTop="0.75rem"
+  document.querySelector(element).style.paddingBottom="0.75rem"
+}
+
+export const updateUpMessage = (element) => {
+  document.querySelector(element).style.paddingLeft="0.75rem"
+  document.querySelector(element).style.paddingRight="0.75rem"
+
+  document.querySelector(element).style.paddingTop="40px"
+  document.querySelector(element).style.paddingBottom="0.75rem"
+}
+
+export const updateDownMessage = (element) => {
+  document.querySelector(element).style.paddingLeft="0.75rem"
+  document.querySelector(element).style.paddingRight="0.75rem"
+
+  document.querySelector(element).style.paddingTop="0.75rem"
+  document.querySelector(element).style.paddingBottom="30px"
+}
+
+
 export const temp1Logic = () => {
   document.querySelectorAll(".extra-text").forEach((eachtext) => {
     eachtext.classList.add("hidden");

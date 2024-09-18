@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from "react";
 import header from "../assets/img/header.png";
 import product from "../assets/img/product.png";
-import { temp1Logic } from "../assets/js/temp1";
+import { temp1Logic, updateDownMessage, updateRectangle, updateStar, updateUpMessage } from "../assets/js/temp1";
 import Draggable from "react-draggable";
 import { useRef } from "react";
 import { Tabs } from "../components/Tabs";
@@ -250,6 +250,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
+                      updateDownMessage(".first-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -261,6 +262,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
+                      updateDownMessage(".first-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -272,6 +274,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
+                      updateUpMessage(".first-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -283,6 +286,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
+                      updateUpMessage(".first-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -294,6 +298,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
+                      updateRectangle(".first-display span")
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -304,6 +309,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpriceone(`star`);
+                      updateStar(".first-display span")
                     }}
                     className="cursor-pointer"
                   >
@@ -450,6 +456,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
+                      updateDownMessage(".first-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -461,6 +468,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
+                      updateDownMessage(".first-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -472,6 +480,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
+                      updateUpMessage(".first-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -483,6 +492,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
+                      updateUpMessage(".first-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -494,6 +504,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
+                      updateRectangle(".first-display .extra-text")
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -504,6 +515,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextraone(`star`);
+                      updateStar(".first-display .extra-text")
                     }}
                     className="cursor-pointer"
                   >
@@ -792,6 +804,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
+                      updateDownMessage(".second-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -803,6 +816,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
+                      updateDownMessage(".second-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -814,6 +828,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
+                      updateUpMessage(".second-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -825,6 +840,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
+                      updateUpMessage(".second-display span")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -836,6 +852,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
+                      updateRectangle(".second-display span")
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -845,6 +862,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpricetwo(`star`);
+                      updateStar(".second-display span")
                     }}
                     className="cursor-pointer"
                   >
@@ -990,6 +1008,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
+                      updateDownMessage(".second-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1001,6 +1020,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
+                      updateDownMessage(".second-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1012,6 +1032,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
+                      updateUpMessage(".second-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1023,6 +1044,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
+                      updateUpMessage(".second-display .extra-text")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1034,6 +1056,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
+                      updateRectangle(".second-display .extra-text")
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -1044,6 +1067,8 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextratwo(`star`);
+                      updateStar(".second-display .extra-text")
+                      
                     }}
                     className="cursor-pointer"
                   >
@@ -1280,70 +1305,8 @@ export const Temp1 = () => {
                       clipPath: clippathpriceone!="star"?clippathpriceone:"url(#my-clip-path)",
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
-                      paddingBottom:
-                        clippathpriceone ==
-                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
-                          ? `${
-                              Number(pricesizeone) > 50
-                                ? `${pricesizeone / 2}px`
-                                : `20px`
-                            }`
-                          : clippathpriceone ==
-                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                            `${
-                              Number(pricesizeone) > 50
-                                ? `${pricesizeone / 2}px`
-                                : `20px`
-                            }`,
-                      paddingTop:
-                        clippathpriceone ==
-                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
-                          ? `${
-                              Number(pricesizeone) > 40
-                                ? `${pricesizeone / 1.5}px`
-                                : `30px`
-                            }`
-                          : clippathpriceone ==
-                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                            `${
-                              Number(pricesizeone) > 40
-                                ? `${pricesizeone / 1.5}px`
-                                : `30px`
-                            }`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${clippathpriceone == "star" && "star"} font-bold text-[30px] rounded-lg cursor-grab ${
-                      clippathpriceone ==
-                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      `!pt-2`
-                    } 
-                    
-                    ${
-                      clippathpriceone ==
-                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2"
-                    } 
-                  
-                    
-                    ${
-                      clippathpriceone ==
-                        "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
-                      "!p-[30px]"
-                    }
-                    
-                    ${
-                      clippathpriceone ==
-                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pb-2"
-                    }
-                    ${
-                      clippathpriceone ==
-                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pb-2"
-                    }
-
-                   
-                    
-                    `}
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${clippathpriceone == "star" && "star"} font-bold text-[30px] rounded-lg cursor-grab`}
                   >
                     200$
                   </span>
@@ -1433,74 +1396,9 @@ export const Temp1 = () => {
                       clipPath: clippathpricetwo!="star"?clippathpricetwo:"url(#my-clip-path)",
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
-                      paddingBottom:
-                        clippathpricetwo ==
-                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)"
-                          ? `${
-                              Number(pricesizetwo) > 50
-                                ? `${pricesizetwo / 2}px`
-                                : `20px`
-                            }`
-                          : clippathpricetwo ==
-                              "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                            `${
-                              Number(pricesizetwo) > 50
-                                ? `${pricesizetwo / 2}px`
-                                : `20px`
-                            }`,
-                      paddingTop:
-                        clippathpricetwo ==
-                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)"
-                          ? `${
-                              Number(pricesizetwo) > 40
-                                ? `${pricesizetwo / 1.5}px`
-                                : `30px`
-                            }`
-                          : clippathpricetwo ==
-                              "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                            `${
-                              Number(pricesizetwo) > 40
-                                ? `${pricesizetwo / 1.5}px`
-                                : `30px`
-                            }`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab 
-                      
-                       ${clippathpricetwo == "star" && "star"}
-                      
-                      ${
-                      clippathpricetwo ==
-                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 "
-                    } 
-                    
-                    ${
-                      clippathpricetwo ==
-                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 "
-                    } 
-                    
-                    
-                    
-
-                    
-                    ${
-                      clippathpricetwo ==
-                        "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
-                      "!p-[30px]"
-                    }
-                    
-                    ${
-                      clippathpricetwo ==
-                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      " !pb-2"
-                    }
-                    ${
-                      clippathpricetwo ==
-                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pb-2"
-                    }
-                     
+                      ${clippathpricetwo == "star" && "star"}                    
                     `}
                   >
                     240$
@@ -1515,44 +1413,7 @@ export const Temp1 = () => {
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text
-                      
-                      ${clippathextratwo == "star" && "star"}
-                      
-                      ${
-                      clippathextratwo ==
-                        "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
-                      "!pt-2 !pb-6"
-                    } 
-                    
-                    ${
-                      clippathextratwo ==
-                        "polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)" &&
-                      "!pt-2 !pb-5"
-                    } 
-                    
-                    
-                    
-
-                    
-                    ${
-                      clippathextratwo ==
-                        "polygon(79.9% 90.08%, 50.38% 80%, 21.12% 90.82%, 21.59% 59.63%, 2.26% 35.15%, 32.06% 25.95%, 49.37% 0%, 67.33% 25.51%, 97.35% 33.95%, 78.65% 58.91%)" &&
-                      "!p-[30px]"
-                    }
-                    
-                    ${
-                      clippathextratwo ==
-                        "polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)" &&
-                      "!pt-7 !pb-2"
-                    }
-                    ${
-                      clippathextratwo ==
-                        "polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)" &&
-                      "!pt-7 !pb-2"
-                    }
-                    
-                    
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${clippathextratwo == "star" && "star"}
                     `}
 
                     
