@@ -240,6 +240,7 @@ export const Temp1 = () => {
                     value={pricesizeone}
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
+                      updateStar(".first-display span",e.target.value)
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -445,6 +446,7 @@ export const Temp1 = () => {
                     value={extrasizeone}
                     onChange={(e) => {
                       setextrasizeone(e.target.value);
+                      updateStar(".first-display .extra-text",e.target.value)
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -457,6 +459,7 @@ export const Temp1 = () => {
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
                       updateDownMessage(".first-display .extra-text")
+                      
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -794,6 +797,7 @@ export const Temp1 = () => {
                     value={pricesizetwo}
                     onChange={(e) => {
                       setpricesizetwo(e.target.value);
+                      updateStar(".second-display span",e.target.value)
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -997,6 +1001,7 @@ export const Temp1 = () => {
                     value={extrasizetwo}
                     onChange={(e) => {
                       setextrasizetwo(e.target.value);
+                      updateStar(".second-display .extra-text",e.target.value)
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />

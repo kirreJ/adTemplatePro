@@ -1,11 +1,34 @@
-export const updateStar = (element) => {
-  let totallength=document.querySelector(element).textContent.length
+export const updateStar = (element,fontsize=null) => {
+  const el = document.querySelector(element);
+  const totallength = el.textContent.length;
 
-  document.querySelector(element).style.paddingLeft=`${totallength*10}px`
-  document.querySelector(element).style.paddingRight=`${totallength*10}px`
+  // Get computed font size (in pixels)
+  let fontSize;
 
-  document.querySelector(element).style.paddingTop=`${totallength*12}px`
-  document.querySelector(element).style.paddingBottom=`${totallength*12}px`  
+
+  if(fontsize){
+    fontSize=fontsize
+  }else{
+    fontSize = parseFloat(getComputedStyle(el).fontSize);
+  }
+
+  
+
+  // Calculate padding based on font size and text length
+
+  let adjustments={
+    x:0.3,
+    y:0.3
+  }
+  const paddingLeftRight = totallength * fontSize * adjustments['x']; // Adjust the multiplier as needed
+  const paddingTopBottom = totallength * fontSize * adjustments['y']; // Adjust the multiplier as needed
+
+  // Apply the calculated padding
+  el.style.paddingLeft = `${paddingLeftRight}px`;
+  el.style.paddingRight = `${paddingLeftRight}px`;
+  el.style.paddingTop = `${paddingTopBottom}px`;
+  el.style.paddingBottom = `${paddingTopBottom}px`;
+
 }
 export const updateRectangle = (element) => {
   document.querySelector(element).style.paddingLeft="0.75rem"
