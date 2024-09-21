@@ -38,6 +38,39 @@ export const updateRectangle = (element) => {
   document.querySelector(element).style.paddingBottom="0.75rem"
 }
 
+export const updateRecLast = (element,fontsize=null) => {
+  const el = document.querySelector(element);
+  const totallength = el.textContent.length;
+
+  // Get computed font size (in pixels)
+  let fontSize;
+
+
+  if(fontsize){
+    fontSize=fontsize
+  }else{
+    fontSize = parseFloat(getComputedStyle(el).fontSize);
+  }
+
+  
+
+  // Calculate padding based on font size and text length
+
+  let adjustments={
+    x:0.2,
+    y:0.3
+  }
+  const paddingLeftRight = totallength * fontSize * adjustments['x']; // Adjust the multiplier as needed
+  const paddingTopBottom = totallength * fontSize * adjustments['y']; // Adjust the multiplier as needed
+
+  // Apply the calculated padding
+  el.style.paddingLeft = `${paddingLeftRight}px`;
+  el.style.paddingRight = `${paddingLeftRight}px`;
+  el.style.paddingTop = `${paddingTopBottom}px`;
+  el.style.paddingBottom = `${paddingTopBottom}px`;
+}
+
+
 export const updateUpMessage = (element) => {
   document.querySelector(element).style.paddingLeft="0.75rem"
   document.querySelector(element).style.paddingRight="0.75rem"
@@ -92,31 +125,31 @@ export const temp1Logic = () => {
         let splitting = pricevalue.split(",");
 
         if (splitting.length == 1) {
-          document.querySelector(".first-display span").textContent =
+          document.querySelector(".first-display span p").textContent =
             e.target.value;
         } else {
           let splitmore = splitting[1].split(" ");
 
           if (splitmore.length == 1) {
             document.querySelector(
-              ".first-display span"
+              ".first-display span p"
             ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
           } else {
             document.querySelector(
-              ".first-display span"
+              ".first-display span p"
             ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
           }
         }
 
 
-        if(document.querySelector(".first-display span").classList.contains('star')){
-          let totallength=document.querySelector(".first-display span").textContent.length
+        if(document.querySelector(".first-display span p").classList.contains('star')){
+          let totallength=document.querySelector(".first-display span p").textContent.length
 
-          document.querySelector(".first-display span").style.paddingLeft=`${totallength*10}px`
-          document.querySelector(".first-display span").style.paddingRight=`${totallength*10}px`
+          document.querySelector(".first-display span p").style.paddingLeft=`${totallength*10}px`
+          document.querySelector(".first-display span p").style.paddingRight=`${totallength*10}px`
 
-          document.querySelector(".first-display span").style.paddingTop=`${totallength*12}px`
-          document.querySelector(".first-display span").style.paddingBottom=`${totallength*12}px`  
+          document.querySelector(".first-display span p").style.paddingTop=`${totallength*12}px`
+          document.querySelector(".first-display span p").style.paddingBottom=`${totallength*12}px`  
         }
 
 

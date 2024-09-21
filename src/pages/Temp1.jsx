@@ -1,7 +1,9 @@
 import React, { useEffect, useState } from "react";
 import header from "../assets/img/header.png";
 import product from "../assets/img/product.png";
-import { temp1Logic, updateDownMessage, updateRectangle, updateStar, updateUpMessage } from "../assets/js/temp1";
+import reclast from "../assets/img/rec-last.svg"
+import reclastpng from "../assets/img/rec-last.png"
+import { temp1Logic, updateDownMessage, updateRecLast, updateRectangle, updateStar, updateUpMessage } from "../assets/js/temp1";
 import Draggable from "react-draggable";
 import { useRef } from "react";
 import { Tabs } from "../components/Tabs";
@@ -73,8 +75,7 @@ export const Temp1 = () => {
 <clipPath id="my-clip-path" clipPathUnits="objectBoundingBox"><path d="M0.501,0.769 L0.367,1 l0,-0.268,-0.232,0.134 L0.268,0.635 l-0.268,0 L0.232,0.501,0.001,0.367 l0.268,0,-0.134,-0.232 L0.367,0.268 l0,-0.268 L0.501,0.232,0.635,0.001 l0,0.268,0.232,-0.134 L0.733,0.367 l0.268,0 L0.769,0.501 l0.232,0.134,-0.268,0,0.134,0.232 L0.635,0.733 l0,0.268"></path></clipPath>
 </svg>
 
-
-        <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
+<div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
             <Tabs active={1} />
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
@@ -240,7 +241,10 @@ export const Temp1 = () => {
                     value={pricesizeone}
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
-                      updateStar(".first-display span",e.target.value)
+                      if(clippathpriceone=="star"||clippathpriceone=="recLast")
+                      {
+                        updateStar(".first-display span p",e.target.value)
+                      }
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -251,7 +255,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
-                      updateDownMessage(".first-display span")
+                      updateDownMessage(".first-display span p")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -263,7 +267,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
-                      updateDownMessage(".first-display span")
+                      updateDownMessage(".first-display span p")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -275,7 +279,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
-                      updateUpMessage(".first-display span")
+                      updateUpMessage(".first-display span p")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -287,7 +291,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
-                      updateUpMessage(".first-display span")
+                      updateUpMessage(".first-display span p")
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -299,7 +303,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
-                      updateRectangle(".first-display span")
+                      updateRectangle(".first-display span p")
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -310,7 +314,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpriceone(`star`);
-                      updateStar(".first-display span")
+                      updateStar(".first-display span p")
                     }}
                     className="cursor-pointer"
                   >
@@ -368,6 +372,18 @@ export const Temp1 = () => {
                       </defs>
                     </svg>
                   </div>
+
+                  <div
+                    onClick={(e) => {
+                      setclippathpriceone(`recLast`);
+                      updateRecLast('.first-display span p')
+                    }}
+                    className="cursor-pointer"
+                  >
+                  
+                    <img src={reclast} className="w-[90px]" alt="" />
+                  </div>
+
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -1306,14 +1322,21 @@ export const Temp1 = () => {
                 <Draggable>
                   <span
                     style={{
-                      background: priceBGone,
-                      clipPath: clippathpriceone!="star"?clippathpriceone:"url(#my-clip-path)",
+                      background:clippathpriceone!="recLast"?priceBGone:"",
+                      clipPath: clippathpriceone!="star"?clippathpriceone!="recLast":"url(#my-clip-path)",
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${clippathpriceone == "star" && "star"} font-bold text-[30px] rounded-lg cursor-grab`}
                   >
-                    200$
+                    {
+
+                      clippathpriceone=="recLast"&&(
+                            <img src={reclastpng} className="absolute w-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10" alt="" />
+                      )
+                    }
+                    
+                    <p className="z-20 relative">200$</p>
                   </span>
                 </Draggable>
 
