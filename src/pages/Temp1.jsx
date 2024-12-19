@@ -1,9 +1,16 @@
 import React, { useEffect, useState } from "react";
 import header from "../assets/img/header.png";
 import product from "../assets/img/product.png";
-import reclast from "../assets/img/rec-last.svg"
-import reclastpng from "../assets/img/rec-last.png"
-import { temp1Logic, updateDownMessage, updateRecLast, updateRectangle, updateStar, updateUpMessage } from "../assets/js/temp1";
+import reclast from "../assets/img/rec-last.svg";
+import reclastpng from "../assets/img/rec-last.png";
+import {
+  temp1Logic,
+  updateDownMessage,
+  updateRecLast,
+  updateRectangle,
+  updateStar,
+  updateUpMessage,
+} from "../assets/js/temp1";
 import Draggable from "react-draggable";
 import { useRef } from "react";
 import { Tabs } from "../components/Tabs";
@@ -70,12 +77,30 @@ export const Temp1 = () => {
   return (
     <div className="grid overflow-hidden grid-cols-[1fr_793.7007874px] print_me_grid">
       <div className="h-[100vh] py-14 overflow-auto no-scrollbar left-area-temp1">
+        <svg class="svg absolute -left-[100%] -top-[100%]">
+          <clipPath id="my-clip-path" clipPathUnits="objectBoundingBox">
+            <path d="M0.501,0.769 L0.367,1 l0,-0.268,-0.232,0.134 L0.268,0.635 l-0.268,0 L0.232,0.501,0.001,0.367 l0.268,0,-0.134,-0.232 L0.367,0.268 l0,-0.268 L0.501,0.232,0.635,0.001 l0,0.268,0.232,-0.134 L0.733,0.367 l0.268,0 L0.769,0.501 l0.232,0.134,-0.268,0,0.134,0.232 L0.635,0.733 l0,0.268"></path>
+          </clipPath>
+        </svg>
 
-  <svg class="svg absolute -left-[100%] -top-[100%]">
-<clipPath id="my-clip-path" clipPathUnits="objectBoundingBox"><path d="M0.501,0.769 L0.367,1 l0,-0.268,-0.232,0.134 L0.268,0.635 l-0.268,0 L0.232,0.501,0.001,0.367 l0.268,0,-0.134,-0.232 L0.367,0.268 l0,-0.268 L0.501,0.232,0.635,0.001 l0,0.268,0.232,-0.134 L0.733,0.367 l0.268,0 L0.769,0.501 l0.232,0.134,-0.268,0,0.134,0.232 L0.635,0.733 l0,0.268"></path></clipPath>
-</svg>
+        <svg
+          class="svg absolute -left-[100%] -top-[100%]"
+          width="0"
+          height="0"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <clipPath id="rec-clippath" clipPathUnits="objectBoundingBox">
+              <path
+                d="
+          M0.02008 0.15373L0.08694 0L0.16599 0.0366L0.24504 0.06589L0.37765 0.0937L0.50846 0.11127L0.65434 0.13763L0.84355 0.17716L0.97146 0.2167V0.30802L0.92813 0.32413L0.94498 0.46266L0.98414 0.47291L1 0.48755V0.57987L0.94498 0.59609L0.87421 0.61054L0.78753 0.62811L0.74708 0.64073L0.77827 0.64861L0.83404 0.6652L0.87421 0.68667L0.89957 0.71686H0.92813L0.97146 0.72474L1 0.74132L0.99683 0.83453L0.89957 0.85944L0.88716 0.88726L0.86918 0.91362L0.79707 0.87848L0.75053 0.88726L0.70639 0.89221L0.58668 0.9063L0.46115 0.91947L0.35045 0.93129L0.29124 0.92973L0.20456 0.94903L0.15408 0.97245L0.08743 1L0.05108 0.85212V0.82443H0.06527L0.07764 0.80966L0.08743 0.77452L0.16599 0.75305L0.13654 0.74692L0.12579 0.74692L0.11504 0.73375L0 0.69674V0.61211L0.05108 0.59281V0.57011L0.10245 0.55252L0.02855 0.4052L0.04942 0.37245L0.10245 0.32413L0.21081 0.27669L0.07894 0.24393L0.02855 0.18009L0.02008 0.15373Z"
+                fill="#EDEB06"
+              />
+            </clipPath>
+          </defs>
+        </svg>
 
-<div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
+        <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
             <Tabs active={1} />
             <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
@@ -241,9 +266,11 @@ export const Temp1 = () => {
                     value={pricesizeone}
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
-                      if(clippathpriceone=="star"||clippathpriceone=="recLast")
-                      {
-                        updateStar(".first-display span p",e.target.value)
+                      if (
+                        clippathpriceone == "star" ||
+                        clippathpriceone == "recLast"
+                      ) {
+                        updateStar(".first-display span", e.target.value);
                       }
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
@@ -255,7 +282,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
-                      updateDownMessage(".first-display span p")
+                      updateDownMessage(".first-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -267,7 +294,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
-                      updateDownMessage(".first-display span p")
+                      updateDownMessage(".first-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -279,7 +306,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
-                      updateUpMessage(".first-display span p")
+                      updateUpMessage(".first-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -291,7 +318,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
-                      updateUpMessage(".first-display span p")
+                      updateUpMessage(".first-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -303,7 +330,7 @@ export const Temp1 = () => {
                       setclippathpriceone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
-                      updateRectangle(".first-display span p")
+                      updateRectangle(".first-display span");
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -314,7 +341,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpriceone(`star`);
-                      updateStar(".first-display span p")
+                      updateStar(".first-display span");
                     }}
                     className="cursor-pointer"
                   >
@@ -376,14 +403,22 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpriceone(`recLast`);
-                      updateRecLast('.first-display span p')
+                      updateRecLast(".first-display span");
                     }}
                     className="cursor-pointer"
                   >
-                  
-                    <img src={reclast} className="w-[90px]" alt="" />
+                    <svg
+                      width="55"
+                      viewBox="0 0 473 342"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M9.5 52.5L41 0L78.5 12.5L116 22.5L178.5 32L240.5 38L309.5 47L399 60.5L459.5 74V105.5L439.5 111L447 158L465.5 161.5L473 166.5V198L447 203.5L414 208.5L372.5 214.5L351.5 218.5L368 221.5L394.5 227.5L414 234.5L425.5 244.5H439.5L459.5 247.5L473 253L471.5 285L425.5 293.5L420 303L411 312L377 300L355 303L334 305L277.5 309.5L218 314L169.5 317.5L129.5 324L96 331.5L59.5 341.5L31.5 291V281.5H37.5L44.5 276.5L59.5 264.5L85 256L67.5 253L59.5 256L54.5 250.5L0 237.5V209.5L31.5 202V195L48.5 188.5L13.5 138.5L23.5 127.5L48.5 110L99.5 95L37.5 77L13.5 61.5L9.5 52.5Z"
+                        fill="#F1A462"
+                      />
+                    </svg>
                   </div>
-
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -462,7 +497,7 @@ export const Temp1 = () => {
                     value={extrasizeone}
                     onChange={(e) => {
                       setextrasizeone(e.target.value);
-                      updateStar(".first-display .extra-text",e.target.value)
+                      updateStar(".first-display .extra-text", e.target.value);
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -474,8 +509,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
-                      updateDownMessage(".first-display .extra-text")
-                      
+                      updateDownMessage(".first-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -487,7 +521,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
-                      updateDownMessage(".first-display .extra-text")
+                      updateDownMessage(".first-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -499,7 +533,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
-                      updateUpMessage(".first-display .extra-text")
+                      updateUpMessage(".first-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -511,7 +545,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
-                      updateUpMessage(".first-display .extra-text")
+                      updateUpMessage(".first-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -523,7 +557,7 @@ export const Temp1 = () => {
                       setclippathextraone(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
-                      updateRectangle(".first-display .extra-text")
+                      updateRectangle(".first-display .extra-text");
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -534,7 +568,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextraone(`star`);
-                      updateStar(".first-display .extra-text")
+                      updateStar(".first-display .extra-text");
                     }}
                     className="cursor-pointer"
                   >
@@ -593,6 +627,25 @@ export const Temp1 = () => {
                     </svg>
                   </div>
 
+                  <div
+                    onClick={(e) => {
+                      setclippathextraone(`recLast`);
+                      updateRecLast(".first-display .extra-text");
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="55"
+                      viewBox="0 0 473 342"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M9.5 52.5L41 0L78.5 12.5L116 22.5L178.5 32L240.5 38L309.5 47L399 60.5L459.5 74V105.5L439.5 111L447 158L465.5 161.5L473 166.5V198L447 203.5L414 208.5L372.5 214.5L351.5 218.5L368 221.5L394.5 227.5L414 234.5L425.5 244.5H439.5L459.5 247.5L473 253L471.5 285L425.5 293.5L420 303L411 312L377 300L355 303L334 305L277.5 309.5L218 314L169.5 317.5L129.5 324L96 331.5L59.5 341.5L31.5 291V281.5H37.5L44.5 276.5L59.5 264.5L85 256L67.5 253L59.5 256L54.5 250.5L0 237.5V209.5L31.5 202V195L48.5 188.5L13.5 138.5L23.5 127.5L48.5 110L99.5 95L37.5 77L13.5 61.5L9.5 52.5Z"
+                        fill="#F1A462"
+                      />
+                    </svg>
+                  </div>
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -813,7 +866,7 @@ export const Temp1 = () => {
                     value={pricesizetwo}
                     onChange={(e) => {
                       setpricesizetwo(e.target.value);
-                      updateStar(".second-display span",e.target.value)
+                      updateStar(".second-display span", e.target.value);
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -824,7 +877,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
-                      updateDownMessage(".second-display span")
+                      updateDownMessage(".second-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -836,7 +889,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
-                      updateDownMessage(".second-display span")
+                      updateDownMessage(".second-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -848,7 +901,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
-                      updateUpMessage(".second-display span")
+                      updateUpMessage(".second-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -860,7 +913,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
-                      updateUpMessage(".second-display span")
+                      updateUpMessage(".second-display span");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -872,7 +925,7 @@ export const Temp1 = () => {
                       setclippathpricetwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
-                      updateRectangle(".second-display span")
+                      updateRectangle(".second-display span");
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -882,7 +935,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathpricetwo(`star`);
-                      updateStar(".second-display span")
+                      updateStar(".second-display span");
                     }}
                     className="cursor-pointer"
                   >
@@ -938,6 +991,26 @@ export const Temp1 = () => {
                           <rect width="97" height="101" fill="white" />
                         </clipPath>
                       </defs>
+                    </svg>
+                  </div>
+
+                  <div
+                    onClick={(e) => {
+                      setclippathpricetwo(`recLast`);
+                      updateRecLast(".second-display span");
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="55"
+                      viewBox="0 0 473 342"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M9.5 52.5L41 0L78.5 12.5L116 22.5L178.5 32L240.5 38L309.5 47L399 60.5L459.5 74V105.5L439.5 111L447 158L465.5 161.5L473 166.5V198L447 203.5L414 208.5L372.5 214.5L351.5 218.5L368 221.5L394.5 227.5L414 234.5L425.5 244.5H439.5L459.5 247.5L473 253L471.5 285L425.5 293.5L420 303L411 312L377 300L355 303L334 305L277.5 309.5L218 314L169.5 317.5L129.5 324L96 331.5L59.5 341.5L31.5 291V281.5H37.5L44.5 276.5L59.5 264.5L85 256L67.5 253L59.5 256L54.5 250.5L0 237.5V209.5L31.5 202V195L48.5 188.5L13.5 138.5L23.5 127.5L48.5 110L99.5 95L37.5 77L13.5 61.5L9.5 52.5Z"
+                        fill="#F1A462"
+                      />
                     </svg>
                   </div>
                 </div>
@@ -1017,7 +1090,7 @@ export const Temp1 = () => {
                     value={extrasizetwo}
                     onChange={(e) => {
                       setextrasizetwo(e.target.value);
-                      updateStar(".second-display .extra-text",e.target.value)
+                      updateStar(".second-display .extra-text", e.target.value);
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -1029,7 +1102,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(50% 0%, 100% 0, 100% 43%, 100% 80%, 41% 80%, 28% 100%, 18% 79%, 0 78%, 0 0)`
                       );
-                      updateDownMessage(".second-display .extra-text")
+                      updateDownMessage(".second-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1041,7 +1114,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)`
                       );
-                      updateDownMessage(".second-display .extra-text")
+                      updateDownMessage(".second-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1053,7 +1126,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(22% 0, 39% 29%, 100% 29%, 100% 100%, 0 100%, 0 29%, 19% 29%)`
                       );
-                      updateUpMessage(".second-display .extra-text")
+                      updateUpMessage(".second-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1065,7 +1138,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(75% 0, 79% 30%, 100% 29%, 100% 100%, 0 100%, 0 29%, 58% 29%)`
                       );
-                      updateUpMessage(".second-display .extra-text")
+                      updateUpMessage(".second-display .extra-text");
                     }}
                     className="w-[40px] h-[40px] bg-[#F1A462]"
                     style={{
@@ -1077,7 +1150,7 @@ export const Temp1 = () => {
                       setclippathextratwo(
                         `polygon(0% 0%, 100% 0%, 100% 75%, 100% 100%, 77% 100%, 50% 100%, 0 100%)`
                       );
-                      updateRectangle(".second-display .extra-text")
+                      updateRectangle(".second-display .extra-text");
                     }}
                     className="w-[45px] h-[35px] bg-[#F1A462]"
                     style={{
@@ -1088,8 +1161,7 @@ export const Temp1 = () => {
                   <div
                     onClick={(e) => {
                       setclippathextratwo(`star`);
-                      updateStar(".second-display .extra-text")
-                      
+                      updateStar(".second-display .extra-text");
                     }}
                     className="cursor-pointer"
                   >
@@ -1148,6 +1220,26 @@ export const Temp1 = () => {
                     </svg>
                   </div>
 
+                  <div
+                    onClick={(e) => {
+                      setclippathextratwo(`recLast`);
+
+                      updateRecLast(".second-display .extra-text");
+                    }}
+                    className="cursor-pointer"
+                  >
+                    <svg
+                      width="55"
+                      viewBox="0 0 473 342"
+                      fill="none"
+                      xmlns="http://www.w3.org/2000/svg"
+                    >
+                      <path
+                        d="M9.5 52.5L41 0L78.5 12.5L116 22.5L178.5 32L240.5 38L309.5 47L399 60.5L459.5 74V105.5L439.5 111L447 158L465.5 161.5L473 166.5V198L447 203.5L414 208.5L372.5 214.5L351.5 218.5L368 221.5L394.5 227.5L414 234.5L425.5 244.5H439.5L459.5 247.5L473 253L471.5 285L425.5 293.5L420 303L411 312L377 300L355 303L334 305L277.5 309.5L218 314L169.5 317.5L129.5 324L96 331.5L59.5 341.5L31.5 291V281.5H37.5L44.5 276.5L59.5 264.5L85 256L67.5 253L59.5 256L54.5 250.5L0 237.5V209.5L31.5 202V195L48.5 188.5L13.5 138.5L23.5 127.5L48.5 110L99.5 95L37.5 77L13.5 61.5L9.5 52.5Z"
+                        fill="#F1A462"
+                      />
+                    </svg>
+                  </div>
                 </div>
 
                 <div class="slider-custom tint-range">
@@ -1322,34 +1414,50 @@ export const Temp1 = () => {
                 <Draggable>
                   <span
                     style={{
-                      background:clippathpriceone!="recLast"?priceBGone:"",
-                      clipPath: clippathpriceone!="star"?clippathpriceone!="recLast":"url(#my-clip-path)",
+                      background: priceBGone,
+                      clipPath:
+                        clippathpriceone != "star"
+                          ? clippathpriceone != "recLast"
+                            ? clippathpriceone
+                            : "url(#rec-clippath)"
+                          : "url(#my-clip-path)",
                       fontSize:
                         pricesizeone == "" ? "30px" : `${pricesizeone}px`,
                     }}
-                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${clippathpriceone == "star" && "star"} font-bold text-[30px] rounded-lg cursor-grab`}
+                    className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff]  ${
+                      clippathpriceone == "star" && "star"
+                    } ${
+                      clippathpriceone == "recLast" && "recLast"
+                    } font-bold text-[30px] rounded-lg cursor-grab`}
                   >
-                    {
+                    {/* {clippathpriceone == "recLast" && (
+                      <img
+                        src={reclastpng}
+                        className="absolute w-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10"
+                        alt=""
+                      />
+                    )} */}
 
-                      clippathpriceone=="recLast"&&(
-                            <img src={reclastpng} className="absolute w-full left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10" alt="" />
-                      )
-                    }
-                    
                     <p className="z-20 relative">200$</p>
                   </span>
                 </Draggable>
 
-                
                 <Draggable>
                   <div
                     style={{
                       background: extraBGone,
-                      clipPath: clippathextraone!="star"?clippathextraone:"url(#my-clip-path)",
+                      clipPath:
+                        clippathextraone != "star"
+                          ? clippathextraone != "recLast"
+                            ? clippathextraone
+                            : "url(#rec-clippath)"
+                          : "url(#my-clip-path)",
                       fontSize:
                         extrasizeone == "" ? "30px" : `${extrasizeone}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${clippathextraone=="star"&&'star'}  ${
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${
+                      clippathextraone == "star" && "star"
+                    }  ${
                       clippathextraone ==
                         "polygon(0% 0%, 100% 0%, 100% 75%, 75% 75%, 75% 100%, 50% 75%, 0% 75%)" &&
                       "!pt-2 !pb-6"
@@ -1385,8 +1493,6 @@ export const Temp1 = () => {
                     
                     
                     `}
-
-                    
                   >
                     <p>Extra Text</p>
                   </div>
@@ -1421,15 +1527,22 @@ export const Temp1 = () => {
                   <span
                     style={{
                       background: priceBGtwo,
-                      clipPath: clippathpricetwo!="star"?clippathpricetwo:"url(#my-clip-path)",
+                      clipPath:
+                        clippathpricetwo != "star"
+                          ? clippathpricetwo != "recLast"
+                            ? clippathpricetwo
+                            : "url(#rec-clippath)"
+                          : "url(#my-clip-path)",
                       fontSize:
                         pricesizetwo == "" ? "30px" : `${pricesizetwo}px`,
                     }}
                     className={`absolute   top-5 right-0 px-3 py-3 rounded-tr-none rounded-br-none  text-[#fff] font-bold text-[30px] rounded-lg cursor-grab 
-                      ${clippathpricetwo == "star" && "star"}                    
+                      ${
+                        clippathpricetwo == "star" && "star"
+                      }                    
                     `}
                   >
-                    240$
+                    <p>240$</p>
                   </span>
                 </Draggable>
 
@@ -1437,14 +1550,19 @@ export const Temp1 = () => {
                   <div
                     style={{
                       background: extraBGtwo,
-                      clipPath: clippathextratwo!="star"?clippathextratwo:"url(#my-clip-path)",
+                      clipPath:
+                        clippathextratwo != "star"
+                          ? clippathextratwo != "recLast"
+                            ? clippathextratwo
+                            : "url(#rec-clippath)"
+                          : "url(#my-clip-path)",
                       fontSize:
                         extrasizetwo == "" ? "30px" : `${extrasizetwo}px`,
                     }}
-                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${clippathextratwo == "star" && "star"}
+                    className={`absolute  top-5 left-0 px-3 py-3  text-[#fff] font-bold text-[25px] rounded-lg  extra-text ${
+                      clippathextratwo == "star" && "star"
+                    }
                     `}
-
-                    
                   >
                     <p>Extra Text</p>
                   </div>

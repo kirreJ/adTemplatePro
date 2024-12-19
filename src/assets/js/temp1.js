@@ -1,92 +1,63 @@
-export const updateStar = (element,fontsize=null) => {
+export const updateStar = (element, fontsize = null) => {
   const el = document.querySelector(element);
   const totallength = el.textContent.length;
 
   // Get computed font size (in pixels)
   let fontSize;
 
-
-  if(fontsize){
-    fontSize=fontsize
-  }else{
+  if (fontsize) {
+    fontSize = fontsize;
+  } else {
     fontSize = parseFloat(getComputedStyle(el).fontSize);
   }
 
-  
-
   // Calculate padding based on font size and text length
 
-  let adjustments={
-    x:0.3,
-    y:0.3
-  }
-  const paddingLeftRight = totallength * fontSize * adjustments['x']; // Adjust the multiplier as needed
-  const paddingTopBottom = totallength * fontSize * adjustments['y']; // Adjust the multiplier as needed
+  let adjustments = {
+    x: 0.3,
+    y: 0.3,
+  };
+  const paddingLeftRight = totallength * fontSize * adjustments["x"]; // Adjust the multiplier as needed
+  const paddingTopBottom = totallength * fontSize * adjustments["y"]; // Adjust the multiplier as needed
 
   // Apply the calculated padding
   el.style.paddingLeft = `${paddingLeftRight}px`;
   el.style.paddingRight = `${paddingLeftRight}px`;
   el.style.paddingTop = `${paddingTopBottom}px`;
   el.style.paddingBottom = `${paddingTopBottom}px`;
-
-}
+};
 export const updateRectangle = (element) => {
-  document.querySelector(element).style.paddingLeft="0.75rem"
-  document.querySelector(element).style.paddingRight="0.75rem"
+  document.querySelector(element).style.paddingLeft = "0.75rem";
+  document.querySelector(element).style.paddingRight = "0.75rem";
 
-  document.querySelector(element).style.paddingTop="0.75rem"
-  document.querySelector(element).style.paddingBottom="0.75rem"
-}
+  document.querySelector(element).style.paddingTop = "0.75rem";
+  document.querySelector(element).style.paddingBottom = "0.75rem";
+};
 
-export const updateRecLast = (element,fontsize=null) => {
-  const el = document.querySelector(element);
-  const totallength = el.textContent.length;
+export const updateRecLast = (element, fontsize = null) => {
+  let data = document.querySelector(element);
+  data.style.paddingTop = `20px`;
+  data.style.paddingBottom = `20px`;
 
-  // Get computed font size (in pixels)
-  let fontSize;
-
-
-  if(fontsize){
-    fontSize=fontsize
-  }else{
-    fontSize = parseFloat(getComputedStyle(el).fontSize);
-  }
-
-  
-
-  // Calculate padding based on font size and text length
-
-  let adjustments={
-    x:0.2,
-    y:0.3
-  }
-  const paddingLeftRight = totallength * fontSize * adjustments['x']; // Adjust the multiplier as needed
-  const paddingTopBottom = totallength * fontSize * adjustments['y']; // Adjust the multiplier as needed
-
-  // Apply the calculated padding
-  el.style.paddingLeft = `${paddingLeftRight}px`;
-  el.style.paddingRight = `${paddingLeftRight}px`;
-  el.style.paddingTop = `${paddingTopBottom}px`;
-  el.style.paddingBottom = `${paddingTopBottom}px`;
-}
-
+  data.style.paddingLeft = `30px`;
+  data.style.paddingRight = `35px`;
+};
 
 export const updateUpMessage = (element) => {
-  document.querySelector(element).style.paddingLeft="0.75rem"
-  document.querySelector(element).style.paddingRight="0.75rem"
+  document.querySelector(element).style.paddingLeft = "0.75rem";
+  document.querySelector(element).style.paddingRight = "0.75rem";
 
-  document.querySelector(element).style.paddingTop="40px"
-  document.querySelector(element).style.paddingBottom="0.75rem"
-}
+  document.querySelector(element).style.paddingTop = "40px";
+  document.querySelector(element).style.paddingBottom = "0.75rem";
+};
 
 export const updateDownMessage = (element) => {
-  document.querySelector(element).style.paddingLeft="0.75rem"
-  document.querySelector(element).style.paddingRight="0.75rem"
+  document.querySelector(element).style.paddingLeft = "0.75rem";
+  document.querySelector(element).style.paddingRight = "0.75rem";
 
-  document.querySelector(element).style.paddingTop="0.75rem"
-  document.querySelector(element).style.paddingBottom="30px"
-}
-
+  document.querySelector(element).style.paddingTop = "0.75rem";
+  document.querySelector(element).style.paddingBottom = "30px";
+};
 
 export const temp1Logic = () => {
   document.querySelectorAll(".extra-text").forEach((eachtext) => {
@@ -119,9 +90,6 @@ export const temp1Logic = () => {
       } else if (getTypeName === "price") {
         let pricevalue = e.target.value;
 
-
-
-        
         let splitting = pricevalue.split(",");
 
         if (splitting.length == 1) {
@@ -132,27 +100,48 @@ export const temp1Logic = () => {
 
           if (splitmore.length == 1) {
             document.querySelector(
-              ".first-display span p"
+              ".first-display span"
             ).innerHTML = `${splitting[0]}<sup>${splitting[1]}</sup>`;
           } else {
             document.querySelector(
-              ".first-display span p"
+              ".first-display span"
             ).innerHTML = `${splitting[0]}<sup>${splitmore[0]}</sup> ${splitmore[1]}`;
           }
         }
 
+        if (
+          document
+            .querySelector(".first-display span")
+            .classList.contains("star")
+        ) {
+          let totallength = document.querySelector(".first-display span p")
+            .textContent.length;
 
-        if(document.querySelector(".first-display span p").classList.contains('star')){
-          let totallength=document.querySelector(".first-display span p").textContent.length
+          document.querySelector(".first-display span").style.paddingLeft = `${
+            totallength * 10
+          }px`;
+          document.querySelector(".first-display span").style.paddingRight = `${
+            totallength * 10
+          }px`;
 
-          document.querySelector(".first-display span p").style.paddingLeft=`${totallength*10}px`
-          document.querySelector(".first-display span p").style.paddingRight=`${totallength*10}px`
-
-          document.querySelector(".first-display span p").style.paddingTop=`${totallength*12}px`
-          document.querySelector(".first-display span p").style.paddingBottom=`${totallength*12}px`  
+          document.querySelector(".first-display span").style.paddingTop = `${
+            totallength * 12
+          }px`;
+          document.querySelector(
+            ".first-display span"
+          ).style.paddingBottom = `${totallength * 12}px`;
         }
 
+        if (
+          document
+            .querySelector(".first-display span")
+            .classList.contains("recLast")
+        ) {
+          let displayp = document.querySelector(".first-display span p");
 
+          displayp.style.paddingTop = `10px`;
+          displayp.style.paddingBottom = `10px`;
+        }
       } else if (getTypeName === "extra") {
         if (e.target.value.length > 0) {
           document
@@ -166,19 +155,29 @@ export const temp1Logic = () => {
         document.querySelector(".first-display .extra-text p").textContent =
           e.target.value;
 
-          if(document.querySelector(".first-display .extra-text").classList.contains('star')){
-            let totallength=document.querySelector(".first-display .extra-text p").textContent.length
+        if (
+          document
+            .querySelector(".first-display .extra-text")
+            .classList.contains("star")
+        ) {
+          let totallength = document.querySelector(
+            ".first-display .extra-text p"
+          ).textContent.length;
 
-            document.querySelector(".first-display .extra-text").style.paddingLeft=`${totallength*10}px`
-            document.querySelector(".first-display .extra-text").style.paddingRight=`${totallength*10}px`
-  
-            document.querySelector(".first-display .extra-text").style.paddingTop=`${totallength*12}px`
-            document.querySelector(".first-display .extra-text").style.paddingBottom=`${totallength*12}px`  
-          }
+          document.querySelector(
+            ".first-display .extra-text"
+          ).style.paddingLeft = `${totallength * 10}px`;
+          document.querySelector(
+            ".first-display .extra-text"
+          ).style.paddingRight = `${totallength * 10}px`;
 
-     
-
-
+          document.querySelector(
+            ".first-display .extra-text"
+          ).style.paddingTop = `${totallength * 12}px`;
+          document.querySelector(
+            ".first-display .extra-text"
+          ).style.paddingBottom = `${totallength * 12}px`;
+        }
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
         let getTypeNameLocal = previousElement.getAttribute("get-type-name");
@@ -209,7 +208,7 @@ export const temp1Logic = () => {
         let splitting = pricevalue.split(",");
 
         if (splitting.length == 1) {
-          document.querySelector(".second-display span").textContent =
+          document.querySelector(".second-display span p").textContent =
             e.target.value;
         } else {
           let splitmore = splitting[1].split(" ");
@@ -227,18 +226,39 @@ export const temp1Logic = () => {
           }
         }
 
+        if (
+          document
+            .querySelector(".second-display span")
+            .classList.contains("recLast")
+        ) {
+          let displayp = document.querySelector(".second-display span p");
 
-
-        if(document.querySelector(".second-display span").classList.contains('star')){
-          let totallength=document.querySelector(".second-display span").textContent.length
-
-          document.querySelector(".second-display span").style.paddingLeft=`${totallength*10}px`
-          document.querySelector(".second-display span").style.paddingRight=`${totallength*10}px`
-
-          document.querySelector(".second-display span").style.paddingTop=`${totallength*12}px`
-          document.querySelector(".second-display span").style.paddingBottom=`${totallength*12}px`  
+          displayp.style.paddingTop = `10px`;
+          displayp.style.paddingBottom = `10px`;
         }
 
+        if (
+          document
+            .querySelector(".second-display span")
+            .classList.contains("star")
+        ) {
+          let totallength = document.querySelector(".second-display span")
+            .textContent.length;
+
+          document.querySelector(".second-display span").style.paddingLeft = `${
+            totallength * 10
+          }px`;
+          document.querySelector(
+            ".second-display span"
+          ).style.paddingRight = `${totallength * 10}px`;
+
+          document.querySelector(".second-display span").style.paddingTop = `${
+            totallength * 12
+          }px`;
+          document.querySelector(
+            ".second-display span"
+          ).style.paddingBottom = `${totallength * 12}px`;
+        }
       } else if (getTypeName === "extra") {
         document.querySelector(".second-display .extra-text p").textContent =
           e.target.value;
@@ -253,16 +273,29 @@ export const temp1Logic = () => {
             .classList.add("hidden");
         }
 
-        if(document.querySelector(".second-display .extra-text").classList.contains('star')){
-          let totallength=document.querySelector(".second-display .extra-text p").textContent.length
+        if (
+          document
+            .querySelector(".second-display .extra-text")
+            .classList.contains("star")
+        ) {
+          let totallength = document.querySelector(
+            ".second-display .extra-text p"
+          ).textContent.length;
 
-          document.querySelector(".second-display .extra-text").style.paddingLeft=`${totallength*10}px`
-          document.querySelector(".second-display .extra-text").style.paddingRight=`${totallength*10}px`
+          document.querySelector(
+            ".second-display .extra-text"
+          ).style.paddingLeft = `${totallength * 10}px`;
+          document.querySelector(
+            ".second-display .extra-text"
+          ).style.paddingRight = `${totallength * 10}px`;
 
-          document.querySelector(".second-display .extra-text").style.paddingTop=`${totallength*12}px`
-          document.querySelector(".second-display .extra-text").style.paddingBottom=`${totallength*12}px`  
+          document.querySelector(
+            ".second-display .extra-text"
+          ).style.paddingTop = `${totallength * 12}px`;
+          document.querySelector(
+            ".second-display .extra-text"
+          ).style.paddingBottom = `${totallength * 12}px`;
         }
-
       } else if (getTypeName === "font") {
         let previousElement = e.target.previousElementSibling;
         let getTypeNameLocal = previousElement.getAttribute("get-type-name");
