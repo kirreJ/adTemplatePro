@@ -43,6 +43,30 @@ export const updateRecLast = (element, fontsize = null) => {
   data.style.paddingRight = `35px`;
 };
 
+
+export const updateRecLastDynamic = (element, fontSize = 16) => {
+  // Default fontSize to 16px if not provided
+  const data = document.querySelector(element);
+  if (!data) {
+    console.error(`Element ${element} not found.`);
+    return;
+  }
+
+  // Dynamically calculate padding based on font size
+  const paddingTopBottom = '20px'; // Example: 1.25 times the font size
+  const paddingLeft = fontSize * 0.54; // Example: 1.5 times the font size
+  const paddingRight = fontSize * 0.54; // Example: 1.75 times the font size
+
+  // Apply calculated padding
+  data.style.paddingTop = `${paddingTopBottom}px`;
+  data.style.paddingBottom = `${paddingTopBottom}px`;
+  data.style.paddingLeft = `${paddingLeft}px`;
+  data.style.paddingRight = `${paddingRight}px`;
+
+  // Optional: Set font size for the element
+  data.style.fontSize = `${fontSize}px`;
+};
+
 export const updateUpMessage = (element) => {
   document.querySelector(element).style.paddingLeft = "0.75rem";
   document.querySelector(element).style.paddingRight = "0.75rem";
@@ -78,10 +102,10 @@ export const temp1Logic = () => {
 
   const editmainContent = (e) => {
     let RelatedContent = e.target.closest(".input-wrapper");
-
+    console.log(RelatedContent)
     if (RelatedContent.classList[0] === "first") {
       let getTypeName = e.target.getAttribute("get-type-name");
-
+      console.log(getTypeName)
       if (getTypeName === "name") {
         document.querySelector(".first-display h1").textContent =
           e.target.value;

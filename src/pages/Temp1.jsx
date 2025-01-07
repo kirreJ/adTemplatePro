@@ -7,6 +7,7 @@ import {
   temp1Logic,
   updateDownMessage,
   updateRecLast,
+  updateRecLastDynamic,
   updateRectangle,
   updateStar,
   updateUpMessage,
@@ -267,11 +268,21 @@ export const Temp1 = () => {
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
                       if (
-                        clippathpriceone == "star" ||
-                        clippathpriceone == "recLast"
+                        clippathpriceone == "star" 
+                        
                       ) {
                         updateStar(".first-display span", e.target.value);
                       }
+
+                      if (
+                        clippathpriceone == "recLast" 
+                        
+                      ) {
+                        updateRecLastDynamic(".first-display span", e.target.value);
+                      }
+
+
+                      
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -497,7 +508,22 @@ export const Temp1 = () => {
                     value={extrasizeone}
                     onChange={(e) => {
                       setextrasizeone(e.target.value);
-                      updateStar(".first-display .extra-text", e.target.value);
+                      
+                      if (
+                        clippathextraone == "star" 
+                        
+                      ) {
+                        updateStar(".first-display .extra-text", e.target.value);
+                      }
+
+                      if (
+                        clippathextraone == "recLast" 
+                        
+                      ) {
+                        updateRecLastDynamic(".first-display extra-text", e.target.value);
+                      }
+
+
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -866,7 +892,24 @@ export const Temp1 = () => {
                     value={pricesizetwo}
                     onChange={(e) => {
                       setpricesizetwo(e.target.value);
-                      updateStar(".second-display span", e.target.value);
+                      
+
+
+                      if (
+                        clippathpricetwo == "star" 
+                        
+                      ) {
+                        updateStar(".second-display span", e.target.value);
+                      }
+
+                      if (
+                        clippathpricetwo == "recLast" 
+                        
+                      ) {
+                        updateRecLastDynamic(".second-display span", e.target.value);
+                      }
+
+
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -1090,7 +1133,23 @@ export const Temp1 = () => {
                     value={extrasizetwo}
                     onChange={(e) => {
                       setextrasizetwo(e.target.value);
-                      updateStar(".second-display .extra-text", e.target.value);
+                      
+
+                      if (
+                        clippathextratwo == "star" 
+                        
+                      ) {
+                        updateStar(".second-display .extra-text", e.target.value);
+                      }
+
+                      if (
+                        clippathextratwo == "recLast" 
+                        
+                      ) {
+                        updateRecLastDynamic(".second-display extra-text", e.target.value);
+                      }
+
+
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
