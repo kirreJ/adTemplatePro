@@ -1,8 +1,6 @@
 import React, { useEffect, useState } from "react";
 import header from "../assets/img/header.png";
 import product from "../assets/img/product.png";
-import reclast from "../assets/img/rec-last.svg";
-import reclastpng from "../assets/img/rec-last.png";
 import {
   temp1Logic,
   updateDownMessage,
@@ -267,22 +265,16 @@ export const Temp1 = () => {
                     value={pricesizeone}
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
-                      if (
-                        clippathpriceone == "star" 
-                        
-                      ) {
+                      if (clippathpriceone == "star") {
                         updateStar(".first-display span", e.target.value);
                       }
 
-                      if (
-                        clippathpriceone == "recLast" 
-                        
-                      ) {
-                        updateRecLastDynamic(".first-display span", e.target.value);
+                      if (clippathpriceone == "recLast") {
+                        updateRecLastDynamic(
+                          ".first-display span",
+                          e.target.value
+                        );
                       }
-
-
-                      
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -508,22 +500,20 @@ export const Temp1 = () => {
                     value={extrasizeone}
                     onChange={(e) => {
                       setextrasizeone(e.target.value);
-                      
-                      if (
-                        clippathextraone == "star" 
-                        
-                      ) {
-                        updateStar(".first-display .extra-text", e.target.value);
+
+                      if (clippathextraone == "star") {
+                        updateStar(
+                          ".first-display .extra-text",
+                          e.target.value
+                        );
                       }
 
-                      if (
-                        clippathextraone == "recLast" 
-                        
-                      ) {
-                        updateRecLastDynamic(".first-display extra-text", e.target.value);
+                      if (clippathextraone == "recLast") {
+                        updateRecLastDynamic(
+                          ".first-display .extra-text",
+                          e.target.value
+                        );
                       }
-
-
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -892,24 +882,17 @@ export const Temp1 = () => {
                     value={pricesizetwo}
                     onChange={(e) => {
                       setpricesizetwo(e.target.value);
-                      
 
-
-                      if (
-                        clippathpricetwo == "star" 
-                        
-                      ) {
+                      if (clippathpricetwo == "star") {
                         updateStar(".second-display span", e.target.value);
                       }
 
-                      if (
-                        clippathpricetwo == "recLast" 
-                        
-                      ) {
-                        updateRecLastDynamic(".second-display span", e.target.value);
+                      if (clippathpricetwo == "recLast") {
+                        updateRecLastDynamic(
+                          ".second-display span",
+                          e.target.value
+                        );
                       }
-
-
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -1133,23 +1116,20 @@ export const Temp1 = () => {
                     value={extrasizetwo}
                     onChange={(e) => {
                       setextrasizetwo(e.target.value);
-                      
 
-                      if (
-                        clippathextratwo == "star" 
-                        
-                      ) {
-                        updateStar(".second-display .extra-text", e.target.value);
+                      if (clippathextratwo == "star") {
+                        updateStar(
+                          ".second-display .extra-text",
+                          e.target.value
+                        );
                       }
 
-                      if (
-                        clippathextratwo == "recLast" 
-                        
-                      ) {
-                        updateRecLastDynamic(".second-display extra-text", e.target.value);
+                      if (clippathextratwo == "recLast") {
+                        updateRecLastDynamic(
+                          ".second-display extra-text",
+                          e.target.value
+                        );
                       }
-
-
                     }}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />

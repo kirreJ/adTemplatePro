@@ -7,10 +7,6 @@ import { Temp2 } from "./pages/Temp2";
 import { Temp3 } from "./pages/Temp3";
 import { Temp4 } from "./pages/Temp4";
 import { Temp5 } from "./pages/Temp5";
-import { Login } from "./pages/Login";
-import { Signup } from "./pages/Signup";
-import ProtectedRoute from "./components/ProtectedRoute";
-import AnimationComponent from "./pages/AnimationComponent";
 
 const router = createBrowserRouter([
   // {
