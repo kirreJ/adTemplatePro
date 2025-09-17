@@ -153,27 +153,26 @@ export const Temp5 = () => {
         <div className="auth-shadow trigger trigger1 w-[90%] mx-auto">
           <form className="form-login">
             <Tabs active={5} />
-            <h1 className="text-[40px] font-bold mb-1">Realtime Ad Maker</h1>
+            <h1 className="text-[40px] font-bold mb-1">Ad Template Pro</h1>
             <p className="text-[20px] mb-10">
-              Now You can make your own add in realtime and can edit according
-              to your needs.
+            Här kan du skapa dina reklamblad och redigera baserat på dina behov.
             </p>
             <div className="first input-wrapper">
-              <h1 className="text-[30px] font-bold mb-4">First Product</h1>
+              <h1 className="text-[30px] font-bold mb-4">Första Produkten</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Name
+                Produkt Namm
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="name"
                     type="text"
-                    placeholder="Enter Product Name"
+                    placeholder="Ange Produkt Namn"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -224,19 +223,19 @@ export const Temp5 = () => {
               </div>
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
-                  Product Description
+                Produkt Beskrivning
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="desc"
                     type="text"
-                    placeholder="Enter Product Description"
+                    placeholder="Ange Produkt Beskrivning"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     get-type-name="font"
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                 </div>
@@ -290,19 +289,19 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Price
+                Produkt Pris
                 </label>
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
                   <input
                     get-type-name="price"
                     type="text"
-                    placeholder="Enter Product Price"
+                    placeholder="Ange Produkt Pris"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
                     value={colorcodeproductpriceone}
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
                       setcolorcodeproductpriceone(e.target.value);
@@ -312,7 +311,7 @@ export const Temp5 = () => {
 
                   <input
                     type="text"
-                    placeholder="Price Size"
+                    placeholder="Pris Storlek"
                     value={pricesizeone}
                     onChange={(e) => {
                       setpricesizeone(e.target.value);
@@ -526,7 +525,7 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Extra Text (Sale,Discount etc)
+                  Extra Text (Rea,Rabatt m.m)
                 </label>
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
                   <input
@@ -537,7 +536,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Color Code"
+                    placeholder="Färkod"
                     value={colorcodeproductextraone}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
@@ -547,7 +546,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Extra Size"
+                    placeholder="Extra Storlek"
                     value={extrasizeone}
                     onChange={(e) => {
                       setextrasizeone(e.target.value);
@@ -770,27 +769,27 @@ export const Temp5 = () => {
                   for="file1"
                   className="h-[100px] w-full flex items-center justify-center bg-[#F4EFEE] border-[1px] text-[#F1A462] cursor-pointer font-bold border-dashed border-[#F1A462] rounded-lg"
                 >
-                  Upload Product Picture
+                  Ladda upp Produkt Bild
                 </label>
               </div>
             </div>
             <div className="second input-wrapper">
-              <h1 className="text-[30px] font-bold mb-4">Second Product</h1>
+              <h1 className="text-[30px] font-bold mb-4">Andra Produkten</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Name
+                Produkt Namn
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="name"
                     type="text"
-                    placeholder="Enter Product Name"
+                    placeholder="Ange Produkt Namn"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
 
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -843,18 +842,18 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
-                  Product Description
+                Produkt Beskrivning
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="desc"
                     type="text"
-                    placeholder="Enter Product Description"
+                    placeholder="Ange Produkt Beskrivning"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -908,19 +907,19 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Price
+                Produkt Pris
                 </label>
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
                   <input
                     get-type-name="price"
                     type="text"
-                    placeholder="Enter Product Price"
+                    placeholder="Ange Produkt Pris"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
                     value={colorcodeproductpricetwo}
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
                       setcolorcodeproductpricetwo(e.target.value);
@@ -1141,7 +1140,7 @@ export const Temp5 = () => {
               </div>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Extra Text (Sale,Discount etc)
+                  Extra Text (Rea,Rabatt m.m)
                 </label>
 
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
@@ -1153,7 +1152,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     value={colorcodeproductextratwo}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
@@ -1163,7 +1162,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Extra Size"
+                    placeholder="Extra Storlek"
                     value={extrasizetwo}
                     onChange={(e) => {
                       setextrasizetwo(e.target.value);
@@ -1386,28 +1385,28 @@ export const Temp5 = () => {
                   for="file2"
                   className="h-[100px] w-full flex items-center justify-center bg-[#F4EFEE] border-[1px] text-[#F1A462] cursor-pointer font-bold border-dashed border-[#F1A462] rounded-lg"
                 >
-                  Upload Product Picture
+                  Ladda upp Produkt Bild
                 </label>
               </div>
             </div>
 
             <div className="third input-wrapper">
-              <h1 className="text-[30px] font-bold mb-4">Third Product</h1>
+              <h1 className="text-[30px] font-bold mb-4">Tredje Produkten</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Name
+                Produkt Namn
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="name"
                     type="text"
-                    placeholder="Enter Product Name"
+                    placeholder="Ange Produkt Namn"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
 
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -1462,18 +1461,18 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
-                  Product Description
+                Produkt Beskrivning
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="desc"
                     type="text"
-                    placeholder="Enter Product Description"
+                    placeholder="Ange Produkt Beskrivning"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -1527,13 +1526,13 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Price
+                Produkt Pris
                 </label>
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
                   <input
                     get-type-name="price"
                     type="text"
-                    placeholder="Enter Product Price"
+                    placeholder="Ange Produkt Pris"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
@@ -1760,7 +1759,7 @@ export const Temp5 = () => {
               </div>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Extra Text (Sale,Discount etc)
+                  Extra Text (Rea,Rabatt m.m)
                 </label>
 
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
@@ -1772,7 +1771,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     value={colorcodeproductextrathird}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
@@ -1782,7 +1781,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Extra Size"
+                    placeholder="Extra Storlek"
                     value={extrasizethird}
                     onChange={(e) => {
                       setextrasizethird(e.target.value);
@@ -2005,28 +2004,28 @@ export const Temp5 = () => {
                   for="file3"
                   className="h-[100px] w-full flex items-center justify-center bg-[#F4EFEE] border-[1px] text-[#F1A462] cursor-pointer font-bold border-dashed border-[#F1A462] rounded-lg"
                 >
-                  Upload Product Picture
+                  Ladda upp Produkt Bild
                 </label>
               </div>
             </div>
 
             <div className="fourth input-wrapper">
-              <h1 className="text-[30px] font-bold mb-4">Fourth Product</h1>
+              <h1 className="text-[30px] font-bold mb-4">Fjärde Produkten</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Name
+                Produkt Namn
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="name"
                     type="text"
-                    placeholder="Enter Product Name"
+                    placeholder="Ange Produkt Namn"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
 
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -2081,18 +2080,18 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="desc" className="text-[18px] text-[#555555]">
-                  Product Description
+                Produkt Beskrivning
                 </label>
                 <div className="grid grid-cols-[1fr_200px] gap-3">
                   <input
                     get-type-name="desc"
                     type="text"
-                    placeholder="Enter Product Description"
+                    placeholder="Ange Produkt Beskrivning"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
-                    placeholder="Font Size"
+                    placeholder="Font Storlek"
                     get-type-name="font"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
@@ -2146,19 +2145,19 @@ export const Temp5 = () => {
 
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Product Price
+                Produkt Pris
                 </label>
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
                   <input
                     get-type-name="price"
                     type="text"
-                    placeholder="Enter Product Price"
+                    placeholder="Aange Produkt Pris"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                   />
                   <input
                     type="text"
                     value={colorcodeproductpricefourth}
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
                       setcolorcodeproductpricefourth(e.target.value);
@@ -2167,7 +2166,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Price Size"
+                    placeholder="Pris Storlek"
                     value={pricesizefourth}
                     onChange={(e) => {
                       setpricesizefourth(e.target.value);
@@ -2379,7 +2378,7 @@ export const Temp5 = () => {
               </div>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Extra Text (Sale,Discount etc)
+                  Extra Text (Rea,Rabatt m.m)
                 </label>
 
                 <div className="grid grid-cols-[1fr_200px_200px] gap-3">
@@ -2391,7 +2390,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Color Code"
+                    placeholder="Färgkod"
                     value={colorcodeproductextrafourth}
                     className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2"
                     onChange={(e) => {
@@ -2401,7 +2400,7 @@ export const Temp5 = () => {
                   />
                   <input
                     type="text"
-                    placeholder="Extra Size"
+                    placeholder="Extra Storlek"
                     value={extrasizefourth}
                     onChange={(e) => {
                       setextrasizefourth(e.target.value);
@@ -2623,13 +2622,13 @@ export const Temp5 = () => {
                   for="file4"
                   className="h-[100px] w-full flex items-center justify-center bg-[#F4EFEE] border-[1px] text-[#F1A462] cursor-pointer font-bold border-dashed border-[#F1A462] rounded-lg"
                 >
-                  Upload Product Picture
+                  Ladda upp Produkt bild
                 </label>
               </div>
             </div>
 
             <div>
-              <h1 className="text-[30px] font-bold mb-2">Color of Ad Page</h1>
+              <h1 className="text-[30px] font-bold mb-2">Bakgrundsfärg för bladet</h1>
               <div className="mb-5">
                 <div class="slider-custom tint-range">
                   <input
@@ -2678,14 +2677,14 @@ export const Temp5 = () => {
             </div>
 
             <div>
-              <h1 className="text-[30px] font-bold mb-2">Footer</h1>
+              <h1 className="text-[30px] font-bold mb-2">Botten</h1>
               <div className="mb-5">
                 <label for="Email" className="text-[18px] text-[#555555]">
-                  Enter Footer Text
+                  Ange Botten Text
                 </label>
                 <input
                   type="text"
-                  placeholder="Enter Footer Text"
+                  placeholder="Ange Botten Text"
                   className="bg-[transparent] border-[1px] border-[#ddd] text-[#000] h-[50px] w-full rounded-full text-[16px] outline-none px-4 mt-2 footer-text"
                 />
               </div>
@@ -2698,7 +2697,7 @@ export const Temp5 = () => {
                 window.print();
               }}
             >
-              Download PDF
+              Ladda ner PDF
             </button>
           </form>
         </div>
@@ -2725,7 +2724,7 @@ export const Temp5 = () => {
                       style={{ color: producttextone }}
                       className="text-[#fff] font-bold"
                     >
-                      Product Name
+                      Produkt Namn
                     </h1>
                   </Draggable>
                   <Draggable>
@@ -2733,7 +2732,7 @@ export const Temp5 = () => {
                       style={{ color: productdescriptionone }}
                       className="text-[#fff]"
                     >
-                      Product Description
+                      Produkt Beskrivning
                     </p>
                   </Draggable>
                 </div>
@@ -2757,7 +2756,7 @@ export const Temp5 = () => {
                       clippathpriceone == "recLast" && "recLast"
                     } font-bold text-[30px] rounded-lg cursor-grab`}
                   >
-                    <p className="z-20 relative">200$</p>
+                    <p className="z-20 relative">99kr</p>
                   </span>
                 </Draggable>
 
@@ -2829,7 +2828,7 @@ export const Temp5 = () => {
                       style={{ color: producttexttwo }}
                       className="text-[#fff] font-bold"
                     >
-                      Product Name
+                      Produkt Namn
                     </h1>
                   </Draggable>
                   <Draggable>
@@ -2837,7 +2836,7 @@ export const Temp5 = () => {
                       style={{ color: productdescriptiontwo }}
                       className="text-[#fff]"
                     >
-                      Product Description
+                      Produkt Beskrivning
                     </p>
                   </Draggable>
                 </div>
@@ -2861,7 +2860,7 @@ export const Temp5 = () => {
                       clippathpricetwo == "recLast" && "recLast"
                     } font-bold text-[30px] rounded-lg cursor-grab`}
                   >
-                    <p className="z-20 relative">200$</p>
+                    <p className="z-20 relative">99kr</p>
                   </span>
                 </Draggable>
 
@@ -2933,7 +2932,7 @@ export const Temp5 = () => {
                       style={{ color: producttextthird }}
                       className="text-[#fff] font-bold"
                     >
-                      Product Name
+                      Produkt Namn
                     </h1>
                   </Draggable>
                   <Draggable>
@@ -2941,7 +2940,7 @@ export const Temp5 = () => {
                       style={{ color: productdescriptionthird }}
                       className="text-[#fff]"
                     >
-                      Product Description
+                      Produkt Beskrivning
                     </p>
                   </Draggable>
                 </div>
@@ -2965,7 +2964,7 @@ export const Temp5 = () => {
                       clippathpricethird == "recLast" && "recLast"
                     } font-bold text-[30px] rounded-lg cursor-grab`}
                   >
-                    <p className="z-20 relative">200$</p>
+                    <p className="z-20 relative">99kr</p>
                   </span>
                 </Draggable>
 
@@ -3039,7 +3038,7 @@ export const Temp5 = () => {
                         style={{ color: producttextfourth }}
                         className="text-[#fff] font-bold"
                       >
-                        Product Name
+                        Produkt Namn
                       </h1>
                     </Draggable>
                     <Draggable>
@@ -3047,7 +3046,7 @@ export const Temp5 = () => {
                         style={{ color: productdescriptionfourth }}
                         className="text-[#fff]"
                       >
-                        Product Description
+                        Produkt Beskrivning
                       </p>
                     </Draggable>
                   </div>
@@ -3073,7 +3072,7 @@ export const Temp5 = () => {
                         clippathpricefourth == "recLast" && "recLast"
                       } font-bold text-[30px] rounded-lg cursor-grab`}
                     >
-                      <p className="z-20 relative">200$</p>
+                      <p className="z-20 relative">99kr</p>
                     </span>
                   </Draggable>
 
@@ -3139,7 +3138,7 @@ export const Temp5 = () => {
             </div>
           </div>
           <h1 className="w-full py-2 footer-content font-bold bg-[#D83339] text-[#fff] text-center">
-            This is the footer text
+            Detta är botten texten
           </h1>
         </div>
       </div>
